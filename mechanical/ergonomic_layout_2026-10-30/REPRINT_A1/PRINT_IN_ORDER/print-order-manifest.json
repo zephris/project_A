@@ -1,0 +1,134 @@
+{
+  "prepared_date": "2026-11-02",
+  "operation": "Outer filenames only; byte-identical verified slices",
+  "files": [
+    {
+      "order": 1,
+      "file": "01_joint_fit_coupons_OPTIONAL.gcode.3mf",
+      "original_file": "FLAT_BEDS/bed_00_coupon.gcode.3mf",
+      "sha256": "bd3d34fc7ebf4a17e90c44c9b8c87c5f64a30af5bb392862f70940dde1144fec",
+      "part_ids": [
+        "T15",
+        "F15",
+        "T20",
+        "F20",
+        "T25",
+        "F25"
+      ],
+      "optional": true,
+      "seconds": 960.8143920898438,
+      "PLA_g": 1.488548755645752,
+      "PETG_g": 0.0
+    },
+    {
+      "order": 2,
+      "file": "02_trial_plugs_P1_P2_P3_PLA_PETG.gcode.3mf",
+      "original_file": "FLAT_BEDS/bed_plugs.gcode.3mf",
+      "sha256": "e34d4ecef7adbff76906f1f31d5b47885737cfb3ac3e5eb5830d12e93f55ef2d",
+      "part_ids": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "optional": false,
+      "seconds": 2789.698974609375,
+      "PLA_g": 6.328657627105713,
+      "PETG_g": 2.2528750896453857
+    },
+    {
+      "order": 3,
+      "file": "03_spacers_U1_U2_U3_U4_L3_S4_R1_G1_G7.gcode.3mf",
+      "original_file": "FLAT_BEDS/bed_01_flat.gcode.3mf",
+      "sha256": "ca2acdc315fe15c57b722134bd4c0ee159f8833b56fb95796a5dfc202dee97ef",
+      "part_ids": [
+        "U1",
+        "U2",
+        "U4",
+        "U3",
+        "L3",
+        "R1",
+        "S4",
+        "G7",
+        "G1"
+      ],
+      "optional": false,
+      "seconds": 15142.9208984375,
+      "PLA_g": 56.010101318359375,
+      "PETG_g": 0.0
+    },
+    {
+      "order": 4,
+      "file": "04_quarters_S3_L4_T3_S2.gcode.3mf",
+      "original_file": "FLAT_BEDS/bed_02_flat.gcode.3mf",
+      "sha256": "5181d6d4f08de739ac874d2fced41b4cbeee777c9393797269ac52455031eeea",
+      "part_ids": [
+        "S3",
+        "L4",
+        "T3",
+        "S2"
+      ],
+      "optional": false,
+      "seconds": 11118.7236328125,
+      "PLA_g": 46.3627815246582,
+      "PETG_g": 0.0
+    },
+    {
+      "order": 5,
+      "file": "05_quarters_S1_T4_B3.gcode.3mf",
+      "original_file": "FLAT_BEDS/bed_03_flat.gcode.3mf",
+      "sha256": "58148abb022a753803baad4763aa621a837b8f7b3d0350d0cda4f5843fb3d5db",
+      "part_ids": [
+        "S1",
+        "T4",
+        "B3"
+      ],
+      "optional": false,
+      "seconds": 9236.296875,
+      "PLA_g": 43.02450180053711,
+      "PETG_g": 0.0
+    },
+    {
+      "order": 6,
+      "file": "06_quarters_L2_T2_B4.gcode.3mf",
+      "original_file": "FLAT_BEDS/bed_04_flat.gcode.3mf",
+      "sha256": "8e0f1ed7ff826b8929b7bae4f5e34394eb294a40fa924cb0fa0d7249e330f628",
+      "part_ids": [
+        "L2",
+        "T2",
+        "B4"
+      ],
+      "optional": false,
+      "seconds": 10664.9248046875,
+      "PLA_g": 49.84177017211914,
+      "PETG_g": 0.0
+    },
+    {
+      "order": 7,
+      "file": "07_quarters_L1_T1.gcode.3mf",
+      "original_file": "FLAT_BEDS/bed_05_flat.gcode.3mf",
+      "sha256": "0fc8f5060ef6c3de1c4bf17be7b4f0d4a2475262ee1d5ca47e0f4a5b9e8d19d4",
+      "part_ids": [
+        "L1",
+        "T1"
+      ],
+      "optional": false,
+      "seconds": 8546.7841796875,
+      "PLA_g": 38.392417907714844,
+      "PETG_g": 0.0
+    },
+    {
+      "order": 8,
+      "file": "08_quarters_B1_B2.gcode.3mf",
+      "original_file": "FLAT_BEDS/bed_06_flat.gcode.3mf",
+      "sha256": "7d94579bdfd7152741016ccba0fa73a8c0676f50d81f726c8e644005ae5bcc2d",
+      "part_ids": [
+        "B1",
+        "B2"
+      ],
+      "optional": false,
+      "seconds": 8100.630859375,
+      "PLA_g": 40.586395263671875,
+      "PETG_g": 0.0
+    }
+  ]
+}

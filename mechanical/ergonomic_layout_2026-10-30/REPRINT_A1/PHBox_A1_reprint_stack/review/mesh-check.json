@@ -1,0 +1,218 @@
+{
+  "files": [
+    {
+      "name": "top_acrylic_SURROGATE_QUARTER_1",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 2.130894188212551e-06,
+      "volume_fraction_error": 0.0001029530750955061
+    },
+    {
+      "name": "top_acrylic_SURROGATE_QUARTER_2",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.051757914818154e-06,
+      "volume_fraction_error": 0.00010316688234502745
+    },
+    {
+      "name": "top_acrylic_SURROGATE_QUARTER_3",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.0517578295530257e-06,
+      "volume_fraction_error": 7.535622546355942e-05
+    },
+    {
+      "name": "top_acrylic_SURROGATE_QUARTER_4",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.051757857974735e-06,
+      "volume_fraction_error": 0.00011456221048589016
+    },
+    {
+      "name": "bottom_acrylic_SURROGATE_QUARTER_1",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 2.1308941597908415e-06,
+      "volume_fraction_error": 2.9486642017992466e-06
+    },
+    {
+      "name": "bottom_acrylic_SURROGATE_QUARTER_2",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.051757857974735e-06,
+      "volume_fraction_error": 1.1938377245894665e-06
+    },
+    {
+      "name": "bottom_acrylic_SURROGATE_QUARTER_3",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 2.1308941597908415e-06,
+      "volume_fraction_error": 1.0308806812762018e-06
+    },
+    {
+      "name": "bottom_acrylic_SURROGATE_QUARTER_4",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.051757857974735e-06,
+      "volume_fraction_error": 1.5527129164239934e-06
+    },
+    {
+      "name": "switch_plate_QUARTER_1",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 2.130894188212551e-06,
+      "volume_fraction_error": 5.282362623419301e-08
+    },
+    {
+      "name": "switch_plate_QUARTER_2",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.051757857974735e-06,
+      "volume_fraction_error": 6.208648160338782e-07
+    },
+    {
+      "name": "switch_plate_QUARTER_3",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 2.1308941597908415e-06,
+      "volume_fraction_error": 1.9270232514324655e-05
+    },
+    {
+      "name": "switch_plate_QUARTER_4",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.051757857974735e-06,
+      "volume_fraction_error": 1.5006847567355914e-07
+    },
+    {
+      "name": "bottom_spacer_QUARTER_1",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 2.1308941597908415e-06,
+      "volume_fraction_error": 9.369711086954804e-06
+    },
+    {
+      "name": "bottom_spacer_QUARTER_2",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.051757857974735e-06,
+      "volume_fraction_error": 4.722234694842794e-06
+    },
+    {
+      "name": "bottom_spacer_QUARTER_3",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.051757857974735e-06,
+      "volume_fraction_error": 2.470228539329816e-06
+    },
+    {
+      "name": "bottom_spacer_QUARTER_4",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.051757857974735e-06,
+      "volume_fraction_error": 1.654600761913234e-06
+    },
+    {
+      "name": "top_spacer_QUARTER_1",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 2.130894188212551e-06,
+      "volume_fraction_error": 1.340931903678416e-05
+    },
+    {
+      "name": "top_spacer_QUARTER_2",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.051757857974735e-06,
+      "volume_fraction_error": 4.4395203016415905e-06
+    },
+    {
+      "name": "top_spacer_QUARTER_3",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.0517578295530257e-06,
+      "volume_fraction_error": 4.955604782553047e-06
+    },
+    {
+      "name": "top_spacer_QUARTER_4",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.051757857974735e-06,
+      "volume_fraction_error": 6.9329844148311536e-06
+    },
+    {
+      "name": "option_retainer",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 0.0007826501387171447,
+      "volume_fraction_error": 3.955431927646514e-05
+    },
+    {
+      "name": "pad_1_1_INSTALLED_HEIGHT_GAUGE",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.76663207291017e-08,
+      "volume_fraction_error": 1.9898874953486966e-06
+    },
+    {
+      "name": "pad_1_7_INSTALLED_HEIGHT_GAUGE",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 3.76663207291017e-08,
+      "volume_fraction_error": 0.0001867976164389159
+    },
+    {
+      "name": "button_blank_PLA_trial_1",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 0.0028862051665790034,
+      "volume_fraction_error": 0.0004847752261200619
+    },
+    {
+      "name": "button_blank_PLA_trial_2",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 0.0028862051665790034,
+      "volume_fraction_error": 0.0004847752261200619
+    },
+    {
+      "name": "button_blank_PLA_trial_3",
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "size_error_mm": 0.0028862051665790034,
+      "volume_fraction_error": 0.0004847752261200619
+    }
+  ],
+  "count": 26,
+  "failures": [],
+  "panel_families": 5,
+  "dovetail_pairs": 31,
+  "minimum_nominal_female_clearance_mm": 0.2,
+  "coupon_pieces": 6
+}

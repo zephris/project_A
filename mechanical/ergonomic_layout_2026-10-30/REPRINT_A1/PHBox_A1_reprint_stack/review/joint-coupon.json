@@ -1,0 +1,43 @@
+{
+  "parts": [
+    {
+      "name": "joint_15_male",
+      "female_clearance_per_face_mm": 0.15,
+      "file": "coupons/STL/joint_15_male.stl",
+      "sha256": "4f593e298c1cf8481f4013b25be65a06c9df08f9fa214885506d9bb51b23bfc5"
+    },
+    {
+      "name": "joint_15_female",
+      "female_clearance_per_face_mm": 0.15,
+      "file": "coupons/STL/joint_15_female.stl",
+      "sha256": "6cd63504a14c4ced5028ccce12645e008e811276412e2ec853763e56e9819c03"
+    },
+    {
+      "name": "joint_20_male",
+      "female_clearance_per_face_mm": 0.2,
+      "file": "coupons/STL/joint_20_male.stl",
+      "sha256": "4f593e298c1cf8481f4013b25be65a06c9df08f9fa214885506d9bb51b23bfc5"
+    },
+    {
+      "name": "joint_20_female",
+      "female_clearance_per_face_mm": 0.2,
+      "file": "coupons/STL/joint_20_female.stl",
+      "sha256": "1c294520de23ef14c95ebe5dc0e7044c5017d82c813e12cf771f6564474b0397"
+    },
+    {
+      "name": "joint_25_male",
+      "female_clearance_per_face_mm": 0.25,
+      "file": "coupons/STL/joint_25_male.stl",
+      "sha256": "4f593e298c1cf8481f4013b25be65a06c9df08f9fa214885506d9bb51b23bfc5"
+    },
+    {
+      "name": "joint_25_female",
+      "female_clearance_per_face_mm": 0.25,
+      "file": "coupons/STL/joint_25_female.stl",
+      "sha256": "de3ba8a406b4658e3f5cdda069b80897e107867a052ff7d1d042756cbe2d043e"
+    }
+  ],
+  "default_clearance_mm": 0.2,
+  "thickness_mm": 2,
+  "scope": "XY fit trial only; not joint strength or spacer-height qualification."
+}

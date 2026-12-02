@@ -2,14 +2,19 @@
 
 Current switch choice: OEM Kailh Choc V2 with a cross (+) keycap stem. Red switch CAD is a geometric reference; it does not select a procurement variant.
 
-## Current CAD exports
+## Retained 7 October V2 reference exports
+
+These predate the later USB revisions and ergonomic layout. Current enclosure
+work uses the individual models and PCB reference under `../ergonomic_layout_2026-10-30/`.
 - PHBox-ChocV2-assembly.step: native KiCad export including PCB and component models.
 - PHBox-ChocV2-single-compound.step: one CAD compound containing disconnected solids, not one fused continuous body.
 - Units: millimetres. KiCad export origin: 0,0. Register PCB faces before using the enclosure's Z datum; KiCad STEP front face is above its board-bottom datum.
 - board-choc-v2-isometric.png: native KiCad render, visually reviewed.
 - final-choc-v2-geometry-validation.json: saved STEP validity and round-trip checks.
 
-Earlier PHBox-assembly.step, PHBox-single-compound.step, board-isometric.png and Buttoncap*.stl in this folder are V1 historical references, not current V2 enclosure inputs.
+The earlier V1 assembly/compound exports, old cap meshes, board image and applied
+model-attachment scripts were removed on 2 November 2026. Component sources,
+licenses, vendor provenance, V2 exports and saved validation remain.
 
 ## Component models
 | References | Model | Provenance / limitation |

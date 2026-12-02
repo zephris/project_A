@@ -1,35 +1,35 @@
 {
-  "estimated_hours": 28.57853298611111,
-  "AMS_changes": 74,
+  "estimated_hours": 44.03357638888889,
+  "AMS_changes": 124,
   "totals_g": {
-    "PLA": 321.4914855957031,
-    "PETG": 95.75550842285156
+    "PLA": 503.319091796875,
+    "PETG": 154.15106201171875
   },
   "categories": [
     {
       "category": "Models and adhesion brim",
-      "PLA_g": 183.87561986758837,
+      "PLA_g": 275.8965710214459,
       "PETG_g": 0
     },
     {
       "category": "Support scaffold and transition",
-      "PLA_g": 80.19634058163038,
+      "PLA_g": 135.9858447500385,
       "PETG_g": 0
     },
     {
       "category": "Release interfaces",
       "PLA_g": 0,
-      "PETG_g": 53.411888122558594
+      "PETG_g": 83.77977752685547
     },
     {
       "category": "Prime tower",
-      "PLA_g": 22.07032647887922,
-      "PETG_g": 6.713865694478138
+      "PLA_g": 32.202881359141756,
+      "PETG_g": 10.667373846430944
     },
     {
       "category": "Purge and material-change waste (inferred)",
-      "PLA_g": 35.34919866760515,
-      "PETG_g": 35.62975460581483
+      "PLA_g": 59.23379466624887,
+      "PETG_g": 59.70391063843233
     }
   ],
   "method": "Slicer totals; feature extrusion volumes partition supports/tower. Purge is total minus main minus tower, including rounding residuals. No weighed consumption."

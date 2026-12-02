@@ -1,0 +1,115 @@
+{
+  "parts": [
+    {
+      "name": "joint_15_male",
+      "mark": {
+        "id": "T15",
+        "depth_mm": 0.1,
+        "pixel_mm": 0.6,
+        "xy_mm": [
+          6.670227511213061,
+          7.0
+        ],
+        "z_mm": 2.0,
+        "rotation_deg": 0,
+        "face": "top"
+      },
+      "female_clearance_per_face_mm": 0.15,
+      "file": "coupons/STL/joint_15_male.stl",
+      "sha256": "57da849fa5013d5b4b753b7b7ffb80be033f02a2340d4c3639964191f5a46676"
+    },
+    {
+      "name": "joint_15_female",
+      "mark": {
+        "id": "F15",
+        "depth_mm": 0.1,
+        "pixel_mm": 0.6,
+        "xy_mm": [
+          4.949999999999999,
+          1.75
+        ],
+        "z_mm": 2.0,
+        "rotation_deg": 0,
+        "face": "top"
+      },
+      "female_clearance_per_face_mm": 0.15,
+      "file": "coupons/STL/joint_15_female.stl",
+      "sha256": "f4f5eb85d7ac34b26903cfd9b56653de5ec88418abd0bff3f163b04c4a44a62d"
+    },
+    {
+      "name": "joint_20_male",
+      "mark": {
+        "id": "T20",
+        "depth_mm": 0.1,
+        "pixel_mm": 0.6,
+        "xy_mm": [
+          6.670227511213061,
+          7.0
+        ],
+        "z_mm": 2.0,
+        "rotation_deg": 0,
+        "face": "top"
+      },
+      "female_clearance_per_face_mm": 0.2,
+      "file": "coupons/STL/joint_20_male.stl",
+      "sha256": "11e27a9c993aa45a430fb7d56af203a0c1339581412ce3a5e34438536b664e1b"
+    },
+    {
+      "name": "joint_20_female",
+      "mark": {
+        "id": "F20",
+        "depth_mm": 0.1,
+        "pixel_mm": 0.6,
+        "xy_mm": [
+          4.949999999999999,
+          1.75
+        ],
+        "z_mm": 2.0,
+        "rotation_deg": 0,
+        "face": "top"
+      },
+      "female_clearance_per_face_mm": 0.2,
+      "file": "coupons/STL/joint_20_female.stl",
+      "sha256": "e2c543e915f5caa00422e3c9a9f562e651162f695a9bc020d3134ba471b8b987"
+    },
+    {
+      "name": "joint_25_male",
+      "mark": {
+        "id": "T25",
+        "depth_mm": 0.1,
+        "pixel_mm": 0.6,
+        "xy_mm": [
+          6.670227511213061,
+          7.0
+        ],
+        "z_mm": 2.0,
+        "rotation_deg": 0,
+        "face": "top"
+      },
+      "female_clearance_per_face_mm": 0.25,
+      "file": "coupons/STL/joint_25_male.stl",
+      "sha256": "9d1f669c407f12695a4e08076e3aecfaafe68cf148120e2127b8ba238635680d"
+    },
+    {
+      "name": "joint_25_female",
+      "mark": {
+        "id": "F25",
+        "depth_mm": 0.1,
+        "pixel_mm": 0.6,
+        "xy_mm": [
+          4.949999999999999,
+          1.75
+        ],
+        "z_mm": 2.0,
+        "rotation_deg": 0,
+        "face": "top"
+      },
+      "female_clearance_per_face_mm": 0.25,
+      "file": "coupons/STL/joint_25_female.stl",
+      "sha256": "7ea84f31a45b4dac7355c95cc052a1b777df3aa1ffee20bb20f0d2ed04206157"
+    }
+  ],
+  "default_clearance_mm": 0.2,
+  "thickness_mm": 2,
+  "scope": "XY fit trial only; not joint strength or spacer-height qualification."
+}

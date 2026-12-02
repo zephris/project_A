@@ -1,0 +1,516 @@
+{
+  "printer": "Bambu Lab A1",
+  "nozzle_mm": 0.4,
+  "plate": "Textured PEI",
+  "model_material": "PLA",
+  "support_base": "PLA",
+  "support_interface": "PETG",
+  "gap_mm": 1.0,
+  "minimum_source_inset_mm": 14.0,
+  "minimum_generated_path_margin_mm": 5.0,
+  "tower_reserve_xy_mm": [
+    182,
+    166,
+    242,
+    232
+  ],
+  "part_count": 26,
+  "height_mm": 47.95,
+  "parts": [
+    {
+      "name": "top_acrylic_SURROGATE_QUARTER_1",
+      "source": "STL/top_acrylic_SURROGATE_QUARTER_1.stl",
+      "sha256": "1d0b86349469def3fa63ed5307b3356049190a3df4cfa3f1e2a0f925e27e4533",
+      "size_mm": [
+        157.64045502242612,
+        110.84045502243114,
+        2.0
+      ],
+      "footprint_mm": [
+        157.64045502242612,
+        110.84045502243114
+      ],
+      "x": 14.0,
+      "y": 14.0,
+      "z": 0.0,
+      "rotation_deg": 0,
+      "column": "panel 1"
+    },
+    {
+      "name": "top_acrylic_SURROGATE_QUARTER_2",
+      "source": "STL/top_acrylic_SURROGATE_QUARTER_2.stl",
+      "sha256": "58b4eb52995a00d64228a6d77d6296f2acb947525038fc41ec1c5d3e025dd64e",
+      "size_mm": [
+        138.20000000000007,
+        110.84045502243113,
+        2.0
+      ],
+      "footprint_mm": [
+        138.20000000000007,
+        110.84045502243113
+      ],
+      "x": 14.0,
+      "y": 130.0,
+      "z": 0.0,
+      "rotation_deg": 0,
+      "column": "panel 2"
+    },
+    {
+      "name": "top_acrylic_SURROGATE_QUARTER_3",
+      "source": "STL/top_acrylic_SURROGATE_QUARTER_3.stl",
+      "sha256": "826b92561fcdfd12b6fe722b5adc43e83f4f41c93ac62dba086ef1e178da7c03",
+      "size_mm": [
+        154.20000000000002,
+        83.40000000000504,
+        2.0
+      ],
+      "footprint_mm": [
+        154.20000000000002,
+        83.40000000000504
+      ],
+      "x": 14.0,
+      "y": 14.0,
+      "z": 3.0,
+      "rotation_deg": 0,
+      "column": "panel 1"
+    },
+    {
+      "name": "top_acrylic_SURROGATE_QUARTER_4",
+      "source": "STL/top_acrylic_SURROGATE_QUARTER_4.stl",
+      "sha256": "0d8fc3346dbd25f214dce96ac215bfba4c6bbc9a87fa5f6fea7d5aec2b0e3cd9",
+      "size_mm": [
+        138.20000000000005,
+        83.40000000000506,
+        2.0
+      ],
+      "footprint_mm": [
+        138.20000000000005,
+        83.40000000000506
+      ],
+      "x": 14.0,
+      "y": 130.0,
+      "z": 3.0,
+      "rotation_deg": 0,
+      "column": "panel 2"
+    },
+    {
+      "name": "bottom_acrylic_SURROGATE_QUARTER_1",
+      "source": "STL/bottom_acrylic_SURROGATE_QUARTER_1.stl",
+      "sha256": "9419b7098cf2d6597b86767c2acb3f34c0a40dc0179adc785ae3be33c949df86",
+      "size_mm": [
+        157.64045502242615,
+        110.84045502243114,
+        2.0
+      ],
+      "footprint_mm": [
+        157.64045502242615,
+        110.84045502243114
+      ],
+      "x": 14.0,
+      "y": 14.0,
+      "z": 6.0,
+      "rotation_deg": 0,
+      "column": "panel 1"
+    },
+    {
+      "name": "bottom_acrylic_SURROGATE_QUARTER_2",
+      "source": "STL/bottom_acrylic_SURROGATE_QUARTER_2.stl",
+      "sha256": "279c333559db072d2eaee7c6872ab38a58e6d0ca34cbb94b37e8ac93cf7f9d92",
+      "size_mm": [
+        138.20000000000005,
+        110.84045502243113,
+        2.0
+      ],
+      "footprint_mm": [
+        138.20000000000005,
+        110.84045502243113
+      ],
+      "x": 14.0,
+      "y": 130.0,
+      "z": 6.0,
+      "rotation_deg": 0,
+      "column": "panel 2"
+    },
+    {
+      "name": "bottom_acrylic_SURROGATE_QUARTER_3",
+      "source": "STL/bottom_acrylic_SURROGATE_QUARTER_3.stl",
+      "sha256": "3d6675cb9178f1b426cc38a14bb1f5ec2a63461cadfc2a09a34099bb2bc957e4",
+      "size_mm": [
+        157.64045502242615,
+        83.40000000000504,
+        2.0
+      ],
+      "footprint_mm": [
+        157.64045502242615,
+        83.40000000000504
+      ],
+      "x": 14.0,
+      "y": 14.0,
+      "z": 9.0,
+      "rotation_deg": 0,
+      "column": "panel 1"
+    },
+    {
+      "name": "bottom_acrylic_SURROGATE_QUARTER_4",
+      "source": "STL/bottom_acrylic_SURROGATE_QUARTER_4.stl",
+      "sha256": "effcff0d8b5f4ea4a51133bf67aa019b436980967396c99b51ee0265b255b396",
+      "size_mm": [
+        138.20000000000005,
+        83.40000000000504,
+        2.0
+      ],
+      "footprint_mm": [
+        138.20000000000005,
+        83.40000000000504
+      ],
+      "x": 14.0,
+      "y": 130.0,
+      "z": 9.0,
+      "rotation_deg": 0,
+      "column": "panel 2"
+    },
+    {
+      "name": "switch_plate_QUARTER_1",
+      "source": "STL/switch_plate_QUARTER_1.stl",
+      "sha256": "0e6fd4567b78cbca34cf39e13f1b3785926e69f24e1917b17d8dabfa3845399f",
+      "size_mm": [
+        153.64045502242612,
+        90.59873402242611,
+        1.3000000000000007
+      ],
+      "footprint_mm": [
+        153.64045502242612,
+        90.59873402242611
+      ],
+      "x": 14.0,
+      "y": 14.0,
+      "z": 12.0,
+      "rotation_deg": 0,
+      "column": "panel 1"
+    },
+    {
+      "name": "switch_plate_QUARTER_2",
+      "source": "STL/switch_plate_QUARTER_2.stl",
+      "sha256": "c8582be73e0cd028e7c79475eb192c1ac1935224456265e6c0e5324d7b45d763",
+      "size_mm": [
+        134.20000000000005,
+        90.59873402242613,
+        1.3000000000000007
+      ],
+      "footprint_mm": [
+        134.20000000000005,
+        90.59873402242613
+      ],
+      "x": 14.0,
+      "y": 130.0,
+      "z": 12.0,
+      "rotation_deg": 0,
+      "column": "panel 2"
+    },
+    {
+      "name": "switch_plate_QUARTER_3",
+      "source": "STL/switch_plate_QUARTER_3.stl",
+      "sha256": "5006b55b8840a6aa4fca9dac32d36d83ba9463b63e10c9775faf48c7c83b04a5",
+      "size_mm": [
+        153.64045502242615,
+        63.15827900000002,
+        1.3000000000000007
+      ],
+      "footprint_mm": [
+        153.64045502242615,
+        63.15827900000002
+      ],
+      "x": 14.0,
+      "y": 14.0,
+      "z": 14.3,
+      "rotation_deg": 0,
+      "column": "panel 1"
+    },
+    {
+      "name": "switch_plate_QUARTER_4",
+      "source": "STL/switch_plate_QUARTER_4.stl",
+      "sha256": "febad47a0541eea0822aed70e34425e9bc6072c96d2a0a5ed89a88fc1acacde7",
+      "size_mm": [
+        134.20000000000005,
+        63.15827900000003,
+        1.3000000000000007
+      ],
+      "footprint_mm": [
+        134.20000000000005,
+        63.15827900000003
+      ],
+      "x": 14.0,
+      "y": 130.0,
+      "z": 14.3,
+      "rotation_deg": 0,
+      "column": "panel 2"
+    },
+    {
+      "name": "bottom_spacer_QUARTER_1",
+      "source": "STL/bottom_spacer_QUARTER_1.stl",
+      "sha256": "2d1dacd5bd529333af941f5d2729470b223b2b4fdfbae4b753fb855261b4b849",
+      "size_mm": [
+        157.64045502242615,
+        110.84045502243113,
+        3.1500000000000004
+      ],
+      "footprint_mm": [
+        157.64045502242615,
+        110.84045502243113
+      ],
+      "x": 14.0,
+      "y": 14.0,
+      "z": 16.6,
+      "rotation_deg": 0,
+      "column": "panel 1"
+    },
+    {
+      "name": "bottom_spacer_QUARTER_2",
+      "source": "STL/bottom_spacer_QUARTER_2.stl",
+      "sha256": "2e4bc624d2fcb8450f445cd462f747bf1c307c6d386c98370c1913d830a8e9dc",
+      "size_mm": [
+        138.20000000000005,
+        110.84045502243114,
+        3.1500000000000004
+      ],
+      "footprint_mm": [
+        138.20000000000005,
+        110.84045502243114
+      ],
+      "x": 14.0,
+      "y": 130.0,
+      "z": 16.6,
+      "rotation_deg": 0,
+      "column": "panel 2"
+    },
+    {
+      "name": "bottom_spacer_QUARTER_3",
+      "source": "STL/bottom_spacer_QUARTER_3.stl",
+      "sha256": "de631478a792aefb302412f52c06984e7f5c6fe3721f4d221f87b59486bce921",
+      "size_mm": [
+        154.20000000000005,
+        83.40000000000504,
+        5.4
+      ],
+      "footprint_mm": [
+        154.20000000000005,
+        83.40000000000504
+      ],
+      "x": 14.0,
+      "y": 14.0,
+      "z": 20.8,
+      "rotation_deg": 0,
+      "column": "panel 1"
+    },
+    {
+      "name": "bottom_spacer_QUARTER_4",
+      "source": "STL/bottom_spacer_QUARTER_4.stl",
+      "sha256": "ffcbbfa6d59d92b86b469a90cebe2f1180d164c519a935ce57d4647a84545d63",
+      "size_mm": [
+        138.20000000000005,
+        83.40000000000504,
+        5.4
+      ],
+      "footprint_mm": [
+        138.20000000000005,
+        83.40000000000504
+      ],
+      "x": 14.0,
+      "y": 130.0,
+      "z": 20.8,
+      "rotation_deg": 0,
+      "column": "panel 2"
+    },
+    {
+      "name": "top_spacer_QUARTER_1",
+      "source": "STL/top_spacer_QUARTER_1.stl",
+      "sha256": "0669a4788c974a1b82e7a4b3d20f29e5266ca374e8ec0f48685e0f2de2e56db0",
+      "size_mm": [
+        157.64045502242612,
+        110.84045502243113,
+        9.850000000000001
+      ],
+      "footprint_mm": [
+        157.64045502242612,
+        110.84045502243113
+      ],
+      "x": 14.0,
+      "y": 14.0,
+      "z": 27.2,
+      "rotation_deg": 0,
+      "column": "panel 1"
+    },
+    {
+      "name": "top_spacer_QUARTER_2",
+      "source": "STL/top_spacer_QUARTER_2.stl",
+      "sha256": "4b90d00fa1c194b5226576c97fc6c5733019115874d79c3c9ee6f65359b5b664",
+      "size_mm": [
+        138.20000000000005,
+        110.84045502243113,
+        9.850000000000001
+      ],
+      "footprint_mm": [
+        138.20000000000005,
+        110.84045502243113
+      ],
+      "x": 14.0,
+      "y": 130.0,
+      "z": 27.2,
+      "rotation_deg": 0,
+      "column": "panel 2"
+    },
+    {
+      "name": "top_spacer_QUARTER_3",
+      "source": "STL/top_spacer_QUARTER_3.stl",
+      "sha256": "76d42febd538ee1e5bf448a684406362d030414e922b30c5fe53b6f860176294",
+      "size_mm": [
+        154.20000000000002,
+        83.40000000000504,
+        9.850000000000001
+      ],
+      "footprint_mm": [
+        154.20000000000002,
+        83.40000000000504
+      ],
+      "x": 14.0,
+      "y": 14.0,
+      "z": 38.1,
+      "rotation_deg": 0,
+      "column": "panel 1"
+    },
+    {
+      "name": "top_spacer_QUARTER_4",
+      "source": "STL/top_spacer_QUARTER_4.stl",
+      "sha256": "59efee373e53acb1d75226e0b6eeb5ba7395efcf38057bd325bb68dbb9d98827",
+      "size_mm": [
+        138.20000000000005,
+        83.40000000000504,
+        9.850000000000001
+      ],
+      "footprint_mm": [
+        138.20000000000005,
+        83.40000000000504
+      ],
+      "x": 14.0,
+      "y": 130.0,
+      "z": 38.1,
+      "rotation_deg": 0,
+      "column": "panel 2"
+    },
+    {
+      "name": "option_retainer",
+      "source": "STL/option_retainer.stl",
+      "sha256": "25b54537eab3a285314fedbfb404cbee83af2b17830df4c3eabfea34aa221814",
+      "size_mm": [
+        67.0,
+        17.0,
+        2.8
+      ],
+      "footprint_mm": [
+        67.0,
+        17.0
+      ],
+      "x": 175.0,
+      "y": 14.0,
+      "z": 0.0,
+      "rotation_deg": 0,
+      "column": "bed pocket"
+    },
+    {
+      "name": "button_blank_PLA_trial_1",
+      "source": "STL/button_blank_PLA_trial_1.stl",
+      "sha256": "653209442bfadbab8a5358a9769bc619a450b09398e5b127917906ba5d9a527b",
+      "size_mm": [
+        25.8,
+        25.8,
+        4.400000000000006
+      ],
+      "footprint_mm": [
+        25.8,
+        25.8
+      ],
+      "x": 175.0,
+      "y": 34.0,
+      "z": 0.0,
+      "rotation_deg": 0,
+      "column": "bed pocket"
+    },
+    {
+      "name": "button_blank_PLA_trial_2",
+      "source": "STL/button_blank_PLA_trial_2.stl",
+      "sha256": "653209442bfadbab8a5358a9769bc619a450b09398e5b127917906ba5d9a527b",
+      "size_mm": [
+        25.8,
+        25.8,
+        4.400000000000006
+      ],
+      "footprint_mm": [
+        25.8,
+        25.8
+      ],
+      "x": 203.8,
+      "y": 34.0,
+      "z": 0.0,
+      "rotation_deg": 0,
+      "column": "bed pocket"
+    },
+    {
+      "name": "button_blank_PLA_trial_3",
+      "source": "STL/button_blank_PLA_trial_3.stl",
+      "sha256": "653209442bfadbab8a5358a9769bc619a450b09398e5b127917906ba5d9a527b",
+      "size_mm": [
+        25.8,
+        25.8,
+        4.400000000000006
+      ],
+      "footprint_mm": [
+        25.8,
+        25.8
+      ],
+      "x": 175.0,
+      "y": 62.8,
+      "z": 0.0,
+      "rotation_deg": 0,
+      "column": "bed pocket"
+    },
+    {
+      "name": "pad_1_7_INSTALLED_HEIGHT_GAUGE",
+      "source": "STL/pad_1_7_INSTALLED_HEIGHT_GAUGE.stl",
+      "sha256": "5ed00df0272bf311f76ce4ea060b5225d1e2f7e29708afba02e2f106df7298ff",
+      "size_mm": [
+        18.0,
+        18.000000000000007,
+        1.648796
+      ],
+      "footprint_mm": [
+        18.0,
+        18.000000000000007
+      ],
+      "x": 203.8,
+      "y": 62.8,
+      "z": 0.0,
+      "rotation_deg": 0,
+      "column": "bed pocket"
+    },
+    {
+      "name": "pad_1_1_INSTALLED_HEIGHT_GAUGE",
+      "source": "STL/pad_1_1_INSTALLED_HEIGHT_GAUGE.stl",
+      "sha256": "b3835bf0b11a500b2507de75243c57a1bfe00e9ffdfa0ec74499180c0244d1a9",
+      "size_mm": [
+        8.000000000000275,
+        18.0,
+        1.648796
+      ],
+      "footprint_mm": [
+        8.000000000000275,
+        18.0
+      ],
+      "x": 232.60000000000002,
+      "y": 34.0,
+      "z": 0.0,
+      "rotation_deg": 0,
+      "column": "bed pocket"
+    }
+  ],
+  "warning": "PLA mock and three PLA plug trials; physical support release and fit remain unqualified. Keep multipart assembly intact."
+}

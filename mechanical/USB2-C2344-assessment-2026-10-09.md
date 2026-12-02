@@ -31,8 +31,10 @@ now has six plated through holes and needs no board cutout.
 
 Final KiCad10 DRC: **zero errors, zero unconnected items and zero schematic-parity
 findings**. The same two R2/C4 and R2/R3 silkscreen-clearance warnings remain.
-Evidence and reproducible scripts are in
+Retained evidence and the drawing-derived connector-model factory are in
 [`stage2_work/usb_c2344_2026-10-09`](../stage2_work/usb_c2344_2026-10-09).
+One-time migration scripts, temporary PCB copies and rendering scratch files
+were removed on 2 November 2026; this historical DRC is not a wider-layout release.
 
 The user's images showed a questionable floating SMT reference. The first view
 obscured its open cavity; the later perspective showed the cavity exists. C2344's

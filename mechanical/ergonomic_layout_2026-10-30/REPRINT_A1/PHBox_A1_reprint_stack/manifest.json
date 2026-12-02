@@ -1,0 +1,670 @@
+{
+  "units": "mm",
+  "revision": "triangular-dovetail-joints-2026-11-02",
+  "part_count": 26,
+  "PLA_replacement_and_gauge_parts": 23,
+  "PLA_blanking_plug_trials": 3,
+  "native_verified_reusable_parts": [],
+  "files": [
+    {
+      "name": "top_acrylic_SURROGATE_QUARTER_1",
+      "file": "STL/top_acrylic_SURROGATE_QUARTER_1.stl",
+      "size_mm": [
+        157.64045502242612,
+        110.84045502243114,
+        2.0
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 28065.90845393779,
+      "raw_bounds_mm": [
+        [
+          42.28217999999998,
+          -215.51655800000302,
+          8.0
+        ],
+        [
+          199.9226350224261,
+          -104.67610297757187,
+          10.0
+        ]
+      ],
+      "sha256": "1d0b86349469def3fa63ed5307b3356049190a3df4cfa3f1e2a0f925e27e4533",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "top_acrylic_SURROGATE_QUARTER_2",
+      "file": "STL/top_acrylic_SURROGATE_QUARTER_2.stl",
+      "size_mm": [
+        138.20000000000007,
+        110.84045502243113,
+        2.0
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 25467.12009796269,
+      "raw_bounds_mm": [
+        [
+          196.68217999999993,
+          -215.51655800000302,
+          8.0
+        ],
+        [
+          334.88218,
+          -104.67610297757189,
+          10.0
+        ]
+      ],
+      "sha256": "58b4eb52995a00d64228a6d77d6296f2acb947525038fc41ec1c5d3e025dd64e",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "top_acrylic_SURROGATE_QUARTER_3",
+      "file": "STL/top_acrylic_SURROGATE_QUARTER_3.stl",
+      "size_mm": [
+        154.20000000000002,
+        83.40000000000504,
+        2.0
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 20567.946022992503,
+      "raw_bounds_mm": [
+        [
+          42.28217999999998,
+          -107.91655799999802,
+          8.0
+        ],
+        [
+          196.48218,
+          -24.516557999992997,
+          10.0
+        ]
+      ],
+      "sha256": "826b92561fcdfd12b6fe722b5adc43e83f4f41c93ac62dba086ef1e178da7c03",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "top_acrylic_SURROGATE_QUARTER_4",
+      "file": "STL/top_acrylic_SURROGATE_QUARTER_4.stl",
+      "size_mm": [
+        138.20000000000005,
+        83.40000000000506,
+        2.0
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 18858.33300996168,
+      "raw_bounds_mm": [
+        [
+          196.68217999999996,
+          -107.91655799999805,
+          8.0
+        ],
+        [
+          334.88218,
+          -24.516557999992997,
+          10.0
+        ]
+      ],
+      "sha256": "0d8fc3346dbd25f214dce96ac215bfba4c6bbc9a87fa5f6fea7d5aec2b0e3cd9",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "bottom_acrylic_SURROGATE_QUARTER_1",
+      "file": "STL/bottom_acrylic_SURROGATE_QUARTER_1.stl",
+      "size_mm": [
+        157.64045502242615,
+        110.84045502243114,
+        2.0
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 33075.8384433766,
+      "raw_bounds_mm": [
+        [
+          42.28217999999998,
+          -215.51655800000302,
+          -7.0
+        ],
+        [
+          199.92263502242614,
+          -104.67610297757187,
+          -5.0
+        ]
+      ],
+      "sha256": "9419b7098cf2d6597b86767c2acb3f34c0a40dc0179adc785ae3be33c949df86",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "bottom_acrylic_SURROGATE_QUARTER_2",
+      "file": "STL/bottom_acrylic_SURROGATE_QUARTER_2.stl",
+      "size_mm": [
+        138.20000000000005,
+        110.84045502243113,
+        2.0
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 29563.222662261232,
+      "raw_bounds_mm": [
+        [
+          196.68217999999996,
+          -215.51655800000302,
+          -7.0
+        ],
+        [
+          334.88218,
+          -104.67610297757189,
+          -5.0
+        ]
+      ],
+      "sha256": "279c333559db072d2eaee7c6872ab38a58e6d0ca34cbb94b37e8ac93cf7f9d92",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "bottom_acrylic_SURROGATE_QUARTER_3",
+      "file": "STL/bottom_acrylic_SURROGATE_QUARTER_3.stl",
+      "size_mm": [
+        157.64045502242615,
+        83.40000000000504,
+        2.0
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 25635.825284442333,
+      "raw_bounds_mm": [
+        [
+          42.28217999999998,
+          -107.91655799999802,
+          -7.0
+        ],
+        [
+          199.92263502242614,
+          -24.516557999992997,
+          -5.0
+        ]
+      ],
+      "sha256": "3d6675cb9178f1b426cc38a14bb1f5ec2a63461cadfc2a09a34099bb2bc957e4",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "bottom_acrylic_SURROGATE_QUARTER_4",
+      "file": "STL/bottom_acrylic_SURROGATE_QUARTER_4.stl",
+      "size_mm": [
+        138.20000000000005,
+        83.40000000000504,
+        2.0
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 22816.404253472036,
+      "raw_bounds_mm": [
+        [
+          196.68217999999996,
+          -107.91655799999802,
+          -7.0
+        ],
+        [
+          334.88218,
+          -24.516557999992997,
+          -5.0
+        ]
+      ],
+      "sha256": "effcff0d8b5f4ea4a51133bf67aa019b436980967396c99b51ee0265b255b396",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "switch_plate_QUARTER_1",
+      "file": "STL/switch_plate_QUARTER_1.stl",
+      "size_mm": [
+        153.64045502242612,
+        90.59873402242611,
+        1.3000000000000007
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 14700.460714614135,
+      "raw_bounds_mm": [
+        [
+          46.28218,
+          -211.516558,
+          3.0
+        ],
+        [
+          199.9226350224261,
+          -120.91782397757389,
+          4.300000000000001
+        ]
+      ],
+      "sha256": "0e6fd4567b78cbca34cf39e13f1b3785926e69f24e1917b17d8dabfa3845399f",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "switch_plate_QUARTER_2",
+      "file": "STL/switch_plate_QUARTER_2.stl",
+      "size_mm": [
+        134.20000000000005,
+        90.59873402242613,
+        1.3000000000000007
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 12900.586984536234,
+      "raw_bounds_mm": [
+        [
+          196.68217999999996,
+          -211.516558,
+          3.0
+        ],
+        [
+          330.88218,
+          -120.91782397757387,
+          4.300000000000001
+        ]
+      ],
+      "sha256": "c8582be73e0cd028e7c79475eb192c1ac1935224456265e6c0e5324d7b45d763",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "switch_plate_QUARTER_3",
+      "file": "STL/switch_plate_QUARTER_3.stl",
+      "size_mm": [
+        153.64045502242615,
+        63.15827900000002,
+        1.3000000000000007
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 7501.371473575133,
+      "raw_bounds_mm": [
+        [
+          46.28218,
+          -124.15827900000002,
+          3.0
+        ],
+        [
+          199.92263502242614,
+          -61.0,
+          4.300000000000001
+        ]
+      ],
+      "sha256": "5006b55b8840a6aa4fca9dac32d36d83ba9463b63e10c9775faf48c7c83b04a5",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "switch_plate_QUARTER_4",
+      "file": "STL/switch_plate_QUARTER_4.stl",
+      "size_mm": [
+        134.20000000000005,
+        63.15827900000003,
+        1.3000000000000007
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 6416.8316205126885,
+      "raw_bounds_mm": [
+        [
+          196.68217999999996,
+          -124.15827900000002,
+          3.0
+        ],
+        [
+          330.88218,
+          -61.0,
+          4.300000000000001
+        ]
+      ],
+      "sha256": "febad47a0541eea0822aed70e34425e9bc6072c96d2a0a5ed89a88fc1acacde7",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "bottom_spacer_QUARTER_1",
+      "file": "STL/bottom_spacer_QUARTER_1.stl",
+      "size_mm": [
+        157.64045502242615,
+        110.84045502243113,
+        3.1500000000000004
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 27490.26861061985,
+      "raw_bounds_mm": [
+        [
+          42.28217999999998,
+          -215.51655800000302,
+          -5.0
+        ],
+        [
+          199.92263502242614,
+          -104.67610297757189,
+          -1.8499999999999994
+        ]
+      ],
+      "sha256": "2d1dacd5bd529333af941f5d2729470b223b2b4fdfbae4b753fb855261b4b849",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "bottom_spacer_QUARTER_2",
+      "file": "STL/bottom_spacer_QUARTER_2.stl",
+      "size_mm": [
+        138.20000000000005,
+        110.84045502243114,
+        3.1500000000000004
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 25157.1476392123,
+      "raw_bounds_mm": [
+        [
+          196.68217999999996,
+          -215.51655800000302,
+          -5.0
+        ],
+        [
+          334.88218,
+          -104.67610297757187,
+          -1.8499999999999994
+        ]
+      ],
+      "sha256": "2e4bc624d2fcb8450f445cd462f747bf1c307c6d386c98370c1913d830a8e9dc",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "bottom_spacer_QUARTER_3",
+      "file": "STL/bottom_spacer_QUARTER_3.stl",
+      "size_mm": [
+        154.20000000000005,
+        83.40000000000504,
+        5.4
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 13482.810330302273,
+      "raw_bounds_mm": [
+        [
+          42.28217999999998,
+          -107.91655799999803,
+          -5.0
+        ],
+        [
+          196.48218000000003,
+          -24.516557999992997,
+          0.3999999999999999
+        ]
+      ],
+      "sha256": "de631478a792aefb302412f52c06984e7f5c6fe3721f4d221f87b59486bce921",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "bottom_spacer_QUARTER_4",
+      "file": "STL/bottom_spacer_QUARTER_4.stl",
+      "size_mm": [
+        138.20000000000005,
+        83.40000000000504,
+        5.4
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 18174.19331556686,
+      "raw_bounds_mm": [
+        [
+          196.68217999999996,
+          -107.91655799999802,
+          -5.0
+        ],
+        [
+          334.88218,
+          -24.516557999992997,
+          0.3999999999999999
+        ]
+      ],
+      "sha256": "ffcbbfa6d59d92b86b469a90cebe2f1180d164c519a935ce57d4647a84545d63",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "top_spacer_QUARTER_1",
+      "file": "STL/top_spacer_QUARTER_1.stl",
+      "size_mm": [
+        157.64045502242612,
+        110.84045502243113,
+        9.850000000000001
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 21961.56963418646,
+      "raw_bounds_mm": [
+        [
+          42.28217999999998,
+          -215.51655800000302,
+          -1.85
+        ],
+        [
+          199.9226350224261,
+          -104.67610297757189,
+          8.0
+        ]
+      ],
+      "sha256": "0669a4788c974a1b82e7a4b3d20f29e5266ca374e8ec0f48685e0f2de2e56db0",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "top_spacer_QUARTER_2",
+      "file": "STL/top_spacer_QUARTER_2.stl",
+      "size_mm": [
+        138.20000000000005,
+        110.84045502243113,
+        9.850000000000001
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 20532.951512316165,
+      "raw_bounds_mm": [
+        [
+          196.68217999999996,
+          -215.51655800000302,
+          -1.85
+        ],
+        [
+          334.88218,
+          -104.67610297757189,
+          8.0
+        ]
+      ],
+      "sha256": "4b90d00fa1c194b5226576c97fc6c5733019115874d79c3c9ee6f65359b5b664",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "top_spacer_QUARTER_3",
+      "file": "STL/top_spacer_QUARTER_3.stl",
+      "size_mm": [
+        154.20000000000002,
+        83.40000000000504,
+        9.850000000000001
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 16944.77900105932,
+      "raw_bounds_mm": [
+        [
+          42.28217999999998,
+          -107.91655799999802,
+          -1.85
+        ],
+        [
+          196.48218,
+          -24.516557999992997,
+          8.000000000000002
+        ]
+      ],
+      "sha256": "76d42febd538ee1e5bf448a684406362d030414e922b30c5fe53b6f860176294",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "top_spacer_QUARTER_4",
+      "file": "STL/top_spacer_QUARTER_4.stl",
+      "size_mm": [
+        138.20000000000005,
+        83.40000000000504,
+        9.850000000000001
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 17217.92545386208,
+      "raw_bounds_mm": [
+        [
+          196.68217999999996,
+          -107.91655799999803,
+          -1.85
+        ],
+        [
+          334.88218,
+          -24.516557999992997,
+          8.000000000000002
+        ]
+      ],
+      "sha256": "59efee373e53acb1d75226e0b6eeb5ba7395efcf38057bd325bb68dbb9d98827",
+      "purpose": "PLA dovetail-jointed replacement mock"
+    },
+    {
+      "name": "option_retainer",
+      "file": "STL/option_retainer.stl",
+      "size_mm": [
+        67.0,
+        17.0,
+        2.8
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 719.8508056855628,
+      "raw_bounds_mm": [
+        [
+          210.73218000000003,
+          -49.416558,
+          5.2
+        ],
+        [
+          277.73218,
+          -32.416558,
+          8.0
+        ]
+      ],
+      "sha256": "25b54537eab3a285314fedbfb404cbee83af2b17830df4c3eabfea34aa221814",
+      "purpose": "PLA replacement mock"
+    },
+    {
+      "name": "pad_1_1_INSTALLED_HEIGHT_GAUGE",
+      "file": "STL/pad_1_1_INSTALLED_HEIGHT_GAUGE.stl",
+      "size_mm": [
+        8.000000000000275,
+        18.0,
+        1.648796
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 237.20016876080606,
+      "raw_bounds_mm": [
+        [
+          53.282179999999855,
+          -114.0,
+          -3.25
+        ],
+        [
+          61.28218000000013,
+          -96.0,
+          -1.601204
+        ]
+      ],
+      "sha256": "b3835bf0b11a500b2507de75243c57a1bfe00e9ffdfa0ec74499180c0244d1a9",
+      "purpose": "Rigid PLA foam-height gauge only"
+    },
+    {
+      "name": "pad_1_7_INSTALLED_HEIGHT_GAUGE",
+      "file": "STL/pad_1_7_INSTALLED_HEIGHT_GAUGE.stl",
+      "size_mm": [
+        18.0,
+        18.000000000000007,
+        1.648796
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 367.4968443835374,
+      "raw_bounds_mm": [
+        [
+          136.78218,
+          -158.51655799999847,
+          -3.25
+        ],
+        [
+          154.78218,
+          -140.51655799999847,
+          -1.601204
+        ]
+      ],
+      "sha256": "5ed00df0272bf311f76ce4ea060b5225d1e2f7e29708afba02e2f106df7298ff",
+      "purpose": "Rigid PLA foam-height gauge only"
+    },
+    {
+      "name": "button_blank_PLA_trial_1",
+      "file": "STL/button_blank_PLA_trial_1.stl",
+      "size_mm": [
+        25.8,
+        25.8,
+        4.400000000000006
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 1096.440556274344,
+      "raw_bounds_mm": [
+        [
+          -12.9,
+          -12.9,
+          -1.5797943709000857e-15
+        ],
+        [
+          12.9,
+          12.9,
+          4.400000000000005
+        ]
+      ],
+      "sha256": "653209442bfadbab8a5358a9769bc619a450b09398e5b127917906ba5d9a527b",
+      "purpose": "PLA clip fit trial; not PETG fatigue qualification"
+    },
+    {
+      "name": "button_blank_PLA_trial_2",
+      "file": "STL/button_blank_PLA_trial_2.stl",
+      "size_mm": [
+        25.8,
+        25.8,
+        4.400000000000006
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 1096.440556274344,
+      "raw_bounds_mm": [
+        [
+          -12.9,
+          -12.9,
+          -1.5797943709000857e-15
+        ],
+        [
+          12.9,
+          12.9,
+          4.400000000000005
+        ]
+      ],
+      "sha256": "653209442bfadbab8a5358a9769bc619a450b09398e5b127917906ba5d9a527b",
+      "purpose": "PLA clip fit trial; not PETG fatigue qualification"
+    },
+    {
+      "name": "button_blank_PLA_trial_3",
+      "file": "STL/button_blank_PLA_trial_3.stl",
+      "size_mm": [
+        25.8,
+        25.8,
+        4.400000000000006
+      ],
+      "solid_count": 1,
+      "native_volume_mm3": 1096.440556274344,
+      "raw_bounds_mm": [
+        [
+          -12.9,
+          -12.9,
+          -1.5797943709000857e-15
+        ],
+        [
+          12.9,
+          12.9,
+          4.400000000000005
+        ]
+      ],
+      "sha256": "653209442bfadbab8a5358a9769bc619a450b09398e5b127917906ba5d9a527b",
+      "purpose": "PLA clip fit trial; not PETG fatigue qualification"
+    }
+  ],
+  "source_sha256": {
+    "layout.json": "1638a503c2819bebb27d63aa5a93be337bfa213c712ae7f3bdb7e52f0e97843b",
+    "constraints.json": "fa3421d84aec467f8afd9d317918c78884beba9c91484dd21b7d6aa17b72aa9a",
+    "button-blank-spec.json": "afcf15958dad82440e859476bd9f3e8373750bd3aea49a184adbcad78245653d",
+    "src\\common.py": "fca63e40d1831abf95453f98b0e882aabfaa73c5e44cd313b5542269a50af4ad",
+    "src\\option_common.py": "143506fe51684e4b2bc33d968cf6637a5ff18dafc95ab2281020c5289b68e66a",
+    "src\\button_blank_common.py": "b356775c45b5fd573839af6a296e730f2105fb21f0c774371c02b82a7f48937f",
+    "REPRINT_A1\\src\\panel_joints.py": "e4a8a8a5036e44b1bd7b99b9238d77eee6b6bac7a2ca061cf416275f11955d83"
+  },
+  "warning": "Unpowered mock. Rigid foam gauges are not damping foam. PLA plugs require a first fit trial. Earlier full PCB/assembly routing and tolerance limits remain."
+}

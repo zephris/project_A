@@ -1,0 +1,381 @@
+[
+  {
+    "name": "bed_01_flat",
+    "receipt_version": "1",
+    "evidence": "file-only",
+    "dispatch_authorized": false,
+    "artifact": {
+      "sha256": "ca2acdc315fe15c57b722134bd4c0ee159f8833b56fb95796a5dfc202dee97ef",
+      "byte_length": 2710047,
+      "file_format": "3mf"
+    },
+    "selection": {
+      "bambu_model": "a1",
+      "plate_index": 0,
+      "nozzle_diameters": [
+        0.4
+      ],
+      "bed_type": "textured_plate"
+    },
+    "inspection": {
+      "model": "a1",
+      "nozzleDiameters": [
+        0.4
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "usedFilamentPositions": [
+        0
+      ],
+      "plateInternalPath": "Metadata/plate_1.gcode",
+      "sha256": "ca2acdc315fe15c57b722134bd4c0ee159f8833b56fb95796a5dfc202dee97ef",
+      "maxNozzleTemperature": 220,
+      "maxBedTemperature": 65,
+      "maxChamberTemperature": 0,
+      "bedType": "textured pei plate",
+      "selectsAms": true,
+      "nozzleTypes": [
+        "stainless_steel"
+      ],
+      "nozzleFlows": [
+        "standard"
+      ],
+      "filamentNozzleIndices": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "bed_00_coupon",
+    "receipt_version": "1",
+    "evidence": "file-only",
+    "dispatch_authorized": false,
+    "artifact": {
+      "sha256": "bd3d34fc7ebf4a17e90c44c9b8c87c5f64a30af5bb392862f70940dde1144fec",
+      "byte_length": 131049,
+      "file_format": "3mf"
+    },
+    "selection": {
+      "bambu_model": "a1",
+      "plate_index": 0,
+      "nozzle_diameters": [
+        0.4
+      ],
+      "bed_type": "textured_plate"
+    },
+    "inspection": {
+      "model": "a1",
+      "nozzleDiameters": [
+        0.4
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "usedFilamentPositions": [
+        0
+      ],
+      "plateInternalPath": "Metadata/plate_1.gcode",
+      "sha256": "bd3d34fc7ebf4a17e90c44c9b8c87c5f64a30af5bb392862f70940dde1144fec",
+      "maxNozzleTemperature": 220,
+      "maxBedTemperature": 65,
+      "maxChamberTemperature": 0,
+      "bedType": "textured pei plate",
+      "selectsAms": true,
+      "nozzleTypes": [
+        "stainless_steel"
+      ],
+      "nozzleFlows": [
+        "standard"
+      ],
+      "filamentNozzleIndices": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "bed_02_flat",
+    "receipt_version": "1",
+    "evidence": "file-only",
+    "dispatch_authorized": false,
+    "artifact": {
+      "sha256": "5181d6d4f08de739ac874d2fced41b4cbeee777c9393797269ac52455031eeea",
+      "byte_length": 1248531,
+      "file_format": "3mf"
+    },
+    "selection": {
+      "bambu_model": "a1",
+      "plate_index": 0,
+      "nozzle_diameters": [
+        0.4
+      ],
+      "bed_type": "textured_plate"
+    },
+    "inspection": {
+      "model": "a1",
+      "nozzleDiameters": [
+        0.4
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "usedFilamentPositions": [
+        0
+      ],
+      "plateInternalPath": "Metadata/plate_1.gcode",
+      "sha256": "5181d6d4f08de739ac874d2fced41b4cbeee777c9393797269ac52455031eeea",
+      "maxNozzleTemperature": 220,
+      "maxBedTemperature": 65,
+      "maxChamberTemperature": 0,
+      "bedType": "textured pei plate",
+      "selectsAms": true,
+      "nozzleTypes": [
+        "stainless_steel"
+      ],
+      "nozzleFlows": [
+        "standard"
+      ],
+      "filamentNozzleIndices": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "bed_03_flat",
+    "receipt_version": "1",
+    "evidence": "file-only",
+    "dispatch_authorized": false,
+    "artifact": {
+      "sha256": "58148abb022a753803baad4763aa621a837b8f7b3d0350d0cda4f5843fb3d5db",
+      "byte_length": 679500,
+      "file_format": "3mf"
+    },
+    "selection": {
+      "bambu_model": "a1",
+      "plate_index": 0,
+      "nozzle_diameters": [
+        0.4
+      ],
+      "bed_type": "textured_plate"
+    },
+    "inspection": {
+      "model": "a1",
+      "nozzleDiameters": [
+        0.4
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "usedFilamentPositions": [
+        0
+      ],
+      "plateInternalPath": "Metadata/plate_1.gcode",
+      "sha256": "58148abb022a753803baad4763aa621a837b8f7b3d0350d0cda4f5843fb3d5db",
+      "maxNozzleTemperature": 220,
+      "maxBedTemperature": 65,
+      "maxChamberTemperature": 0,
+      "bedType": "textured pei plate",
+      "selectsAms": true,
+      "nozzleTypes": [
+        "stainless_steel"
+      ],
+      "nozzleFlows": [
+        "standard"
+      ],
+      "filamentNozzleIndices": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "bed_04_flat",
+    "receipt_version": "1",
+    "evidence": "file-only",
+    "dispatch_authorized": false,
+    "artifact": {
+      "sha256": "8e0f1ed7ff826b8929b7bae4f5e34394eb294a40fa924cb0fa0d7249e330f628",
+      "byte_length": 812185,
+      "file_format": "3mf"
+    },
+    "selection": {
+      "bambu_model": "a1",
+      "plate_index": 0,
+      "nozzle_diameters": [
+        0.4
+      ],
+      "bed_type": "textured_plate"
+    },
+    "inspection": {
+      "model": "a1",
+      "nozzleDiameters": [
+        0.4
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "usedFilamentPositions": [
+        0
+      ],
+      "plateInternalPath": "Metadata/plate_1.gcode",
+      "sha256": "8e0f1ed7ff826b8929b7bae4f5e34394eb294a40fa924cb0fa0d7249e330f628",
+      "maxNozzleTemperature": 220,
+      "maxBedTemperature": 65,
+      "maxChamberTemperature": 0,
+      "bedType": "textured pei plate",
+      "selectsAms": true,
+      "nozzleTypes": [
+        "stainless_steel"
+      ],
+      "nozzleFlows": [
+        "standard"
+      ],
+      "filamentNozzleIndices": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "bed_05_flat",
+    "receipt_version": "1",
+    "evidence": "file-only",
+    "dispatch_authorized": false,
+    "artifact": {
+      "sha256": "0fc8f5060ef6c3de1c4bf17be7b4f0d4a2475262ee1d5ca47e0f4a5b9e8d19d4",
+      "byte_length": 791984,
+      "file_format": "3mf"
+    },
+    "selection": {
+      "bambu_model": "a1",
+      "plate_index": 0,
+      "nozzle_diameters": [
+        0.4
+      ],
+      "bed_type": "textured_plate"
+    },
+    "inspection": {
+      "model": "a1",
+      "nozzleDiameters": [
+        0.4
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "usedFilamentPositions": [
+        0
+      ],
+      "plateInternalPath": "Metadata/plate_1.gcode",
+      "sha256": "0fc8f5060ef6c3de1c4bf17be7b4f0d4a2475262ee1d5ca47e0f4a5b9e8d19d4",
+      "maxNozzleTemperature": 220,
+      "maxBedTemperature": 65,
+      "maxChamberTemperature": 0,
+      "bedType": "textured pei plate",
+      "selectsAms": true,
+      "nozzleTypes": [
+        "stainless_steel"
+      ],
+      "nozzleFlows": [
+        "standard"
+      ],
+      "filamentNozzleIndices": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "bed_06_flat",
+    "receipt_version": "1",
+    "evidence": "file-only",
+    "dispatch_authorized": false,
+    "artifact": {
+      "sha256": "7d94579bdfd7152741016ccba0fa73a8c0676f50d81f726c8e644005ae5bcc2d",
+      "byte_length": 348960,
+      "file_format": "3mf"
+    },
+    "selection": {
+      "bambu_model": "a1",
+      "plate_index": 0,
+      "nozzle_diameters": [
+        0.4
+      ],
+      "bed_type": "textured_plate"
+    },
+    "inspection": {
+      "model": "a1",
+      "nozzleDiameters": [
+        0.4
+      ],
+      "materials": [
+        "PLA"
+      ],
+      "usedFilamentPositions": [
+        0
+      ],
+      "plateInternalPath": "Metadata/plate_1.gcode",
+      "sha256": "7d94579bdfd7152741016ccba0fa73a8c0676f50d81f726c8e644005ae5bcc2d",
+      "maxNozzleTemperature": 220,
+      "maxBedTemperature": 65,
+      "maxChamberTemperature": 0,
+      "bedType": "textured pei plate",
+      "selectsAms": true,
+      "nozzleTypes": [
+        "stainless_steel"
+      ],
+      "nozzleFlows": [
+        "standard"
+      ],
+      "filamentNozzleIndices": [
+        0
+      ]
+    }
+  },
+  {
+    "name": "bed_plugs",
+    "receipt_version": "1",
+    "evidence": "file-only",
+    "dispatch_authorized": false,
+    "artifact": {
+      "sha256": "e34d4ecef7adbff76906f1f31d5b47885737cfb3ac3e5eb5830d12e93f55ef2d",
+      "byte_length": 292859,
+      "file_format": "3mf"
+    },
+    "selection": {
+      "bambu_model": "a1",
+      "plate_index": 0,
+      "nozzle_diameters": [
+        0.4
+      ],
+      "bed_type": "textured_plate"
+    },
+    "inspection": {
+      "model": "a1",
+      "nozzleDiameters": [
+        0.4
+      ],
+      "materials": [
+        "PLA",
+        "PETG"
+      ],
+      "usedFilamentPositions": [
+        0,
+        1
+      ],
+      "plateInternalPath": "Metadata/plate_1.gcode",
+      "sha256": "e34d4ecef7adbff76906f1f31d5b47885737cfb3ac3e5eb5830d12e93f55ef2d",
+      "maxNozzleTemperature": 245,
+      "maxBedTemperature": 65,
+      "maxChamberTemperature": 0,
+      "bedType": "textured pei plate",
+      "selectsAms": true,
+      "nozzleTypes": [
+        "stainless_steel"
+      ],
+      "nozzleFlows": [
+        "standard"
+      ],
+      "filamentNozzleIndices": [
+        0,
+        0
+      ]
+    }
+  }
+]

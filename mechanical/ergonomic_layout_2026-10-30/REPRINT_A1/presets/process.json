@@ -1,6 +1,6 @@
 {
   "type": "process",
-  "name": "PHBox A1 replacement-only 20-part stack 0.10mm",
+  "name": "PHBox A1 jointed 26-part stack 0.10mm",
   "from": "system",
   "instantiation": "true",
   "adaptive_layer_height": "0",

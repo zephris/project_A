@@ -27,3 +27,7 @@ pcb_analysis.json
 sch_analysis.json
 # Generic image is not a validated PHBox firmware/configuration release.
 GP2040-CE_0.7.12_Pico2.uf2
+
+# Tool dependency links and regenerable CAD console output.
+node_modules/
+mechanical/**/*.log

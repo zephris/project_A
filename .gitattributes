@@ -1,3 +1,9 @@
 # Preserve upstream CAD model bytes across platforms; avoid textual model diffs.
 3dmodels/*.step binary
 3dmodels/*.wrl binary
+mechanical/heatsink_2026-10-08/STEP/heatsink_fit.step filter=lfs diff=lfs merge=lfs -text
+mechanical/heatsink_2026-10-08/STEP/heatsink_mounting.step filter=lfs diff=lfs merge=lfs -text
+mechanical/heatsink_2026-10-08/STEP/heatsink_mounting_exploded.step filter=lfs diff=lfs merge=lfs -text
+mechanical/sandwich_17mm_2026-10-08/STEP/assembly.step filter=lfs diff=lfs merge=lfs -text
+mechanical/sandwich_17mm_2026-10-08/STEP/exploded.step filter=lfs diff=lfs merge=lfs -text
+spice/models/vendor/Samsung/Samsung_PSPICE_Precise_Intr_Library.zip filter=lfs diff=lfs merge=lfs -text

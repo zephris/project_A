@@ -1,0 +1,717 @@
+{
+  "parts": [
+    {
+      "id": "T1",
+      "file": "STL/top_acrylic_SURROGATE_QUARTER_1.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/T1.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "T2",
+      "file": "STL/top_acrylic_SURROGATE_QUARTER_2.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/T2.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "T3",
+      "file": "STL/top_acrylic_SURROGATE_QUARTER_3.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/T3.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "T4",
+      "file": "STL/top_acrylic_SURROGATE_QUARTER_4.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/T4.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "B1",
+      "file": "STL/bottom_acrylic_SURROGATE_QUARTER_1.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/B1.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "B2",
+      "file": "STL/bottom_acrylic_SURROGATE_QUARTER_2.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/B2.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "B3",
+      "file": "STL/bottom_acrylic_SURROGATE_QUARTER_3.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/B3.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "B4",
+      "file": "STL/bottom_acrylic_SURROGATE_QUARTER_4.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/B4.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "S1",
+      "file": "STL/switch_plate_QUARTER_1.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/S1.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "S2",
+      "file": "STL/switch_plate_QUARTER_2.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/S2.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "S3",
+      "file": "STL/switch_plate_QUARTER_3.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/S3.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "S4",
+      "file": "STL/switch_plate_QUARTER_4.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/S4.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "L1",
+      "file": "STL/bottom_spacer_QUARTER_1.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/L1.json",
+      "horizontal_downfacing_patches": [
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.665621064673303,
+          "short_rectangle_dimension_mm": 7.298365975578026,
+          "bounds_xy_mm": [
+            3.3516335487365723,
+            3.3504083156585693,
+            10.649999618530273,
+            10.649591445922852
+          ]
+        },
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.66562903358863,
+          "short_rectangle_dimension_mm": 7.29836418814501,
+          "bounds_xy_mm": [
+            1.3516336679458618,
+            91.85041046142578,
+            8.649999618530273,
+            99.14958953857422
+          ]
+        },
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.665598331465844,
+          "short_rectangle_dimension_mm": 7.298363077950556,
+          "bounds_xy_mm": [
+            142.0694580078125,
+            1.3504084348678589,
+            149.36781311035156,
+            8.649591445922852
+          ]
+        }
+      ],
+      "supported_trial": false
+    },
+    {
+      "id": "L2",
+      "file": "STL/bottom_spacer_QUARTER_2.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/L2.json",
+      "horizontal_downfacing_patches": [
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.665616639191285,
+          "short_rectangle_dimension_mm": 7.298360502416752,
+          "bounds_xy_mm": [
+            127.5516357421875,
+            3.3504083156585693,
+            134.85000610351562,
+            10.649591445922852
+          ]
+        },
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.66562440409325,
+          "short_rectangle_dimension_mm": 7.2983578252844685,
+          "bounds_xy_mm": [
+            129.5516357421875,
+            91.85041046142578,
+            136.85000610351562,
+            99.14958953857422
+          ]
+        }
+      ],
+      "supported_trial": false
+    },
+    {
+      "id": "L3",
+      "file": "STL/bottom_spacer_QUARTER_3.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/L3.json",
+      "horizontal_downfacing_patches": [
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.665617468665914,
+          "short_rectangle_dimension_mm": 7.298364959135431,
+          "bounds_xy_mm": [
+            3.3516335487365723,
+            72.75041198730469,
+            10.649999618530273,
+            80.04959106445312
+          ]
+        }
+      ],
+      "supported_trial": false
+    },
+    {
+      "id": "L4",
+      "file": "STL/bottom_spacer_QUARTER_4.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/L4.json",
+      "horizontal_downfacing_patches": [
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.66561594849918,
+          "short_rectangle_dimension_mm": 7.298360576079863,
+          "bounds_xy_mm": [
+            39.66945266723633,
+            74.75041198730469,
+            46.96781921386719,
+            82.04959106445312
+          ]
+        },
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.665613043151097,
+          "short_rectangle_dimension_mm": 7.2983658218053105,
+          "bounds_xy_mm": [
+            127.5516357421875,
+            72.75041198730469,
+            134.85000610351562,
+            80.04959106445312
+          ]
+        }
+      ],
+      "supported_trial": false
+    },
+    {
+      "id": "U1",
+      "file": "STL/top_spacer_QUARTER_1.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/U1.json",
+      "horizontal_downfacing_patches": [
+        {
+          "z_mm": 5.25,
+          "area_mm2": 55.70514197120511,
+          "short_rectangle_dimension_mm": 5.999999523162842,
+          "bounds_xy_mm": [
+            3.4000000953674316,
+            0.0,
+            9.399999618530273,
+            10.923896789550781
+          ]
+        },
+        {
+          "z_mm": 5.25,
+          "area_mm2": 127.1999944686886,
+          "short_rectangle_dimension_mm": 5.999999523162842,
+          "bounds_xy_mm": [
+            3.4000000953674316,
+            59.72389602661133,
+            9.399999618530273,
+            80.92389678955078
+          ]
+        },
+        {
+          "z_mm": 5.25,
+          "area_mm2": 127.19998168945312,
+          "short_rectangle_dimension_mm": 6.0,
+          "bounds_xy_mm": [
+            67.1178207397461,
+            101.4404525756836,
+            88.31781768798828,
+            107.4404525756836
+          ]
+        },
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.665621537009429,
+          "short_rectangle_dimension_mm": 7.298366193701812,
+          "bounds_xy_mm": [
+            1.3516336679458618,
+            11.690863609313965,
+            8.649999618530273,
+            18.990047454833984
+          ]
+        },
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.665619585035529,
+          "short_rectangle_dimension_mm": 7.298364957078823,
+          "bounds_xy_mm": [
+            3.3516335487365723,
+            100.19086456298828,
+            10.649999618530273,
+            107.49004364013672
+          ]
+        },
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.66559669864364,
+          "short_rectangle_dimension_mm": 7.298358599663469,
+          "bounds_xy_mm": [
+            142.0694580078125,
+            102.19086456298828,
+            149.36781311035156,
+            109.49004364013672
+          ]
+        }
+      ],
+      "supported_trial": false
+    },
+    {
+      "id": "U2",
+      "file": "STL/top_spacer_QUARTER_2.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/U2.json",
+      "horizontal_downfacing_patches": [
+        {
+          "z_mm": 5.25,
+          "area_mm2": 55.70516308298164,
+          "short_rectangle_dimension_mm": 6.0,
+          "bounds_xy_mm": [
+            128.8000030517578,
+            0.0,
+            134.8000030517578,
+            10.923896789550781
+          ]
+        },
+        {
+          "z_mm": 5.25,
+          "area_mm2": 127.20000457763672,
+          "short_rectangle_dimension_mm": 6.0,
+          "bounds_xy_mm": [
+            128.8000030517578,
+            59.72389602661133,
+            134.8000030517578,
+            80.92389678955078
+          ]
+        },
+        {
+          "z_mm": 5.25,
+          "area_mm2": 127.20000457763672,
+          "short_rectangle_dimension_mm": 6.0,
+          "bounds_xy_mm": [
+            42.71781921386719,
+            101.4404525756836,
+            63.91781997680664,
+            107.4404525756836
+          ]
+        },
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.665615159610752,
+          "short_rectangle_dimension_mm": 7.298357825284478,
+          "bounds_xy_mm": [
+            127.5516357421875,
+            100.19086456298828,
+            134.85000610351562,
+            107.49004364013672
+          ]
+        },
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.665616907434014,
+          "short_rectangle_dimension_mm": 7.298365507526603,
+          "bounds_xy_mm": [
+            129.5516357421875,
+            11.690863609313965,
+            136.85000610351562,
+            18.990047454833984
+          ]
+        }
+      ],
+      "supported_trial": false
+    },
+    {
+      "id": "U3",
+      "file": "STL/top_spacer_QUARTER_3.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/U3.json",
+      "horizontal_downfacing_patches": [
+        {
+          "z_mm": 8.45,
+          "area_mm2": 2.9719972877501277,
+          "short_rectangle_dimension_mm": 0.39999961853027344,
+          "bounds_xy_mm": [
+            112.43499755859375,
+            8.683442115783691,
+            119.86499786376953,
+            9.083441734313965
+          ]
+        },
+        {
+          "z_mm": 9.1,
+          "area_mm2": 11.58574494975619,
+          "short_rectangle_dimension_mm": 0.8000001907348633,
+          "bounds_xy_mm": [
+            139.7178192138672,
+            7.883441925048828,
+            154.1999969482422,
+            8.683442115783691
+          ]
+        },
+        {
+          "z_mm": 9.1,
+          "area_mm2": 4.34465608256869,
+          "short_rectangle_dimension_mm": 0.3000001907348633,
+          "bounds_xy_mm": [
+            139.7178192138672,
+            9.083441734313965,
+            154.1999969482422,
+            9.383441925048828
+          ]
+        },
+        {
+          "z_mm": 7.15,
+          "area_mm2": 4.87286522591603,
+          "short_rectangle_dimension_mm": 0.39999961853027344,
+          "bounds_xy_mm": [
+            142.017822265625,
+            8.683442115783691,
+            154.1999969482422,
+            9.083441734313965
+          ]
+        },
+        {
+          "z_mm": 5.25,
+          "area_mm2": 69.67728058252578,
+          "short_rectangle_dimension_mm": 5.999999523162842,
+          "bounds_xy_mm": [
+            3.4000000953674316,
+            69.8834457397461,
+            9.399999618530273,
+            83.4000015258789
+          ]
+        },
+        {
+          "z_mm": 4.25,
+          "area_mm2": 71.77083211655827,
+          "short_rectangle_dimension_mm": 1.7665576934814453,
+          "bounds_xy_mm": [
+            37.23149108886719,
+            7.633441925048828,
+            78.80414581298828,
+            9.399999618530273
+          ]
+        },
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.665621064673303,
+          "short_rectangle_dimension_mm": 7.298365975578026,
+          "bounds_xy_mm": [
+            3.3516335487365723,
+            3.3504083156585693,
+            10.649999618530273,
+            10.649591445922852
+          ]
+        }
+      ],
+      "supported_trial": false
+    },
+    {
+      "id": "U4",
+      "file": "STL/top_spacer_QUARTER_4.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/U4.json",
+      "horizontal_downfacing_patches": [
+        {
+          "z_mm": 9.1,
+          "area_mm2": 4.254257072032942,
+          "short_rectangle_dimension_mm": 0.8000001907348633,
+          "bounds_xy_mm": [
+            0.0,
+            7.883441925048828,
+            5.317820072174072,
+            8.683442115783691
+          ]
+        },
+        {
+          "z_mm": 9.1,
+          "area_mm2": 1.595347035945906,
+          "short_rectangle_dimension_mm": 0.3000001907348633,
+          "bounds_xy_mm": [
+            0.0,
+            9.083441734313965,
+            5.317820072174072,
+            9.383441925048828
+          ]
+        },
+        {
+          "z_mm": 7.15,
+          "area_mm2": 1.2071268013687586,
+          "short_rectangle_dimension_mm": 0.39999961853027344,
+          "bounds_xy_mm": [
+            0.0,
+            8.683442115783691,
+            3.017819881439209,
+            9.083441734313965
+          ]
+        },
+        {
+          "z_mm": 3.0,
+          "area_mm2": 10.670610299537657,
+          "short_rectangle_dimension_mm": 2.09999942779541,
+          "bounds_xy_mm": [
+            43.97089385986328,
+            7.300000190734863,
+            51.12910461425781,
+            9.399999618530273
+          ]
+        },
+        {
+          "z_mm": 5.25,
+          "area_mm2": 69.67727094900329,
+          "short_rectangle_dimension_mm": 6.0,
+          "bounds_xy_mm": [
+            128.8000030517578,
+            69.8834457397461,
+            134.8000030517578,
+            83.4000015258789
+          ]
+        },
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.61172511117843,
+          "short_rectangle_dimension_mm": 7.259120221200198,
+          "bounds_xy_mm": [
+            39.66937255859375,
+            1.3503625392913818,
+            46.96781921386719,
+            8.649555206298828
+          ]
+        },
+        {
+          "z_mm": 0.55,
+          "area_mm2": 8.665616639191285,
+          "short_rectangle_dimension_mm": 7.298360502416752,
+          "bounds_xy_mm": [
+            127.5516357421875,
+            3.3504083156585693,
+            134.85000610351562,
+            10.649591445922852
+          ]
+        }
+      ],
+      "supported_trial": false
+    },
+    {
+      "id": "R1",
+      "file": "STL/option_retainer.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/R1.json",
+      "horizontal_downfacing_patches": [
+        {
+          "z_mm": 1.7,
+          "area_mm2": 12.96719923775322,
+          "short_rectangle_dimension_mm": 4.400001525878906,
+          "bounds_xy_mm": [
+            31.299999237060547,
+            0.9596588015556335,
+            35.70000076293945,
+            6.040341377258301
+          ]
+        },
+        {
+          "z_mm": 1.7,
+          "area_mm2": 12.967195487508434,
+          "short_rectangle_dimension_mm": 4.400001525878906,
+          "bounds_xy_mm": [
+            31.299999237060547,
+            10.9596586227417,
+            35.70000076293945,
+            16.040340423583984
+          ]
+        }
+      ],
+      "supported_trial": false
+    },
+    {
+      "id": "G1",
+      "file": "STL/pad_1_1_INSTALLED_HEIGHT_GAUGE.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/G1.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "G7",
+      "file": "STL/pad_1_7_INSTALLED_HEIGHT_GAUGE.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/G7.json",
+      "horizontal_downfacing_patches": [],
+      "supported_trial": false
+    },
+    {
+      "id": "P1",
+      "file": "STL/button_blank_PLA_trial_1.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/P1.json",
+      "horizontal_downfacing_patches": [
+        {
+          "z_mm": 0.101,
+          "area_mm2": 3.3599987030029297,
+          "short_rectangle_dimension_mm": 1.880000114440918,
+          "bounds_xy_mm": [
+            10.760000228881836,
+            11.359999656677246,
+            12.640000343322754,
+            14.4399995803833
+          ]
+        },
+        {
+          "z_mm": 0.101,
+          "area_mm2": 3.318398133849769,
+          "short_rectangle_dimension_mm": 1.880000114440918,
+          "bounds_xy_mm": [
+            13.15999984741211,
+            11.359999656677246,
+            15.039999961853027,
+            14.4399995803833
+          ]
+        },
+        {
+          "z_mm": 2.5,
+          "area_mm2": 20.496283488512574,
+          "short_rectangle_dimension_mm": 3.3096244830750208,
+          "bounds_xy_mm": [
+            5.758327007293701,
+            1.3006360530853271,
+            18.700000762939453,
+            5.019892692565918
+          ]
+        },
+        {
+          "z_mm": 2.5,
+          "area_mm2": 20.496286853815036,
+          "short_rectangle_dimension_mm": 3.3096244140498046,
+          "bounds_xy_mm": [
+            7.099999904632568,
+            20.780107498168945,
+            20.04167366027832,
+            24.499364852905273
+          ]
+        }
+      ],
+      "supported_trial": true
+    },
+    {
+      "id": "P2",
+      "file": "STL/button_blank_PLA_trial_2.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/P2.json",
+      "horizontal_downfacing_patches": [
+        {
+          "z_mm": 0.101,
+          "area_mm2": 3.3599987030029297,
+          "short_rectangle_dimension_mm": 1.880000114440918,
+          "bounds_xy_mm": [
+            10.760000228881836,
+            11.359999656677246,
+            12.640000343322754,
+            14.4399995803833
+          ]
+        },
+        {
+          "z_mm": 0.101,
+          "area_mm2": 4.542399308777021,
+          "short_rectangle_dimension_mm": 1.880000114440918,
+          "bounds_xy_mm": [
+            13.15999984741211,
+            11.359999656677246,
+            15.039999961853027,
+            14.4399995803833
+          ]
+        },
+        {
+          "z_mm": 2.5,
+          "area_mm2": 20.496283488512574,
+          "short_rectangle_dimension_mm": 3.3096244830750208,
+          "bounds_xy_mm": [
+            5.758327007293701,
+            1.3006360530853271,
+            18.700000762939453,
+            5.019892692565918
+          ]
+        },
+        {
+          "z_mm": 2.5,
+          "area_mm2": 20.496286853815036,
+          "short_rectangle_dimension_mm": 3.3096244140498046,
+          "bounds_xy_mm": [
+            7.099999904632568,
+            20.780107498168945,
+            20.04167366027832,
+            24.499364852905273
+          ]
+        }
+      ],
+      "supported_trial": true
+    },
+    {
+      "id": "P3",
+      "file": "STL/button_blank_PLA_trial_3.stl",
+      "dfam_facts_file": "FLAT_BEDS/review/dfam/P3.json",
+      "horizontal_downfacing_patches": [
+        {
+          "z_mm": 0.101,
+          "area_mm2": 3.3599987030029297,
+          "short_rectangle_dimension_mm": 1.880000114440918,
+          "bounds_xy_mm": [
+            10.760000228881836,
+            11.359999656677246,
+            12.640000343322754,
+            14.4399995803833
+          ]
+        },
+        {
+          "z_mm": 0.101,
+          "area_mm2": 4.542399308777021,
+          "short_rectangle_dimension_mm": 1.880000114440918,
+          "bounds_xy_mm": [
+            13.15999984741211,
+            11.359999656677246,
+            15.039999961853027,
+            14.4399995803833
+          ]
+        },
+        {
+          "z_mm": 2.5,
+          "area_mm2": 20.496283488512574,
+          "short_rectangle_dimension_mm": 3.3096244830750208,
+          "bounds_xy_mm": [
+            5.758327007293701,
+            1.3006360530853271,
+            18.700000762939453,
+            5.019892692565918
+          ]
+        },
+        {
+          "z_mm": 2.5,
+          "area_mm2": 20.496286853815036,
+          "short_rectangle_dimension_mm": 3.3096244140498046,
+          "bounds_xy_mm": [
+            7.099999904632568,
+            20.780107498168945,
+            20.04167366027832,
+            24.499364852905273
+          ]
+        }
+      ],
+      "supported_trial": true
+    }
+  ],
+  "angle_limit_deg": 45,
+  "scope": "DfAM facts on exact marked STLs; rectangle dimensions screen local ledges only. Actual anchoring and unsupported bridge span are not proven by this metric. Sliced paths and first print need visual review."
+}

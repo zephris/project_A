@@ -1,0 +1,145 @@
+{
+  "file": "C:\\Users\\admin\\Documents\\KiCad\\9.0\\projects\\project_a_latest\\project_A\\mechanical\\ergonomic_layout_2026-10-30\\REPRINT_A1\\FLAT_BEDS\\bed_02_flat.gcode.3mf",
+  "sha256": "5181d6d4f08de739ac874d2fced41b4cbeee777c9393797269ac52455031eeea",
+  "printer": "Bambu Lab A1",
+  "printable_area": [
+    "0x0",
+    "256x0",
+    "256x256",
+    "0x256"
+  ],
+  "print_sequence": "by layer",
+  "required_edge_margin_mm": 5,
+  "xy_bounds_mm": {
+    "service_move_envelope": [
+      -48.2,
+      -0.5,
+      267.0,
+      262.5
+    ],
+    "generated_destinations": [
+      7.645,
+      7.75,
+      246.913,
+      244.73
+    ],
+    "deposition_centerlines": [
+      7.645,
+      7.75,
+      246.913,
+      244.73996
+    ],
+    "deposition_with_line_width": [
+      7.345,
+      7.45,
+      247.213,
+      245.03996
+    ],
+    "feature/Inner wall": [
+      7.864,
+      7.864,
+      246.704,
+      244.6272
+    ],
+    "generated_travel_envelope": [
+      7.23918,
+      7.949,
+      246.645,
+      245.69912
+    ],
+    "feature/Outer wall": [
+      7.345,
+      7.45,
+      247.213,
+      245.03996
+    ],
+    "service_return_move_envelope": [
+      0.0,
+      53.614,
+      261.0,
+      250.0
+    ],
+    "feature/Bottom surface": [
+      8.235,
+      8.217,
+      246.146,
+      244.245
+    ],
+    "feature/Internal solid infill": [
+      8.033,
+      8.033,
+      246.439,
+      244.447
+    ],
+    "feature/Sparse infill": [
+      8.228,
+      8.228,
+      246.241,
+      244.252
+    ],
+    "feature/Floating vertical shell": [
+      8.245,
+      8.245,
+      246.193,
+      244.235
+    ],
+    "feature/Overhang wall": [
+      47.109,
+      147.193,
+      142.489,
+      156.687
+    ],
+    "feature/Bridge": [
+      8.036,
+      8.036,
+      246.225,
+      244.24971
+    ],
+    "feature/Top surface": [
+      7.665,
+      7.669,
+      246.775,
+      244.811
+    ],
+    "feature/Gap infill": [
+      8.059,
+      7.649,
+      246.945,
+      243.54
+    ]
+  },
+  "moves": {
+    "service": 317,
+    "generated": 108578
+  },
+  "arcs": {
+    "service": 40,
+    "generated": 8262
+  },
+  "samples": {
+    "service": [
+      {
+        "line": 683,
+        "command": "G1 X-28.5 F30000"
+      },
+      {
+        "line": 684,
+        "command": "G1 X-48.2 F3000"
+      },
+      {
+        "line": 697,
+        "command": "G1 X-48.2 F3000"
+      },
+      {
+        "line": 725,
+        "command": "G1 X-28.5 F30000"
+      },
+      {
+        "line": 726,
+        "command": "G1 X-48.2 F3000"
+      }
+    ]
+  },
+  "failures": [],
+  "limits": "Generated XY audit, including circular extrema and deposited line width. Custom startup/change/end movements are reported separately and must match the stock A1 profile; their off-bed service travel is not classified as a model-boundary violation. No physical machine motion or clearance observation."
+}

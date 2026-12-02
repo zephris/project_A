@@ -40,11 +40,14 @@ not evidence that every hand will prefer it. See the [selected cap specification
 
 **20 mm export status:** the individual top acrylic and its cutting DXF have
 been regenerated; model inputs and the full-size hand-fit sheet are updated.
-The full `STEP/assembly.step` still contains the earlier cover: its refresh
-failed for lack of system memory. Use the individual panel to inspect this
-change; the combined assembly and earlier mock jobs are not updated print files.
-The **[replacement-only A1 stack](REPRINT_A1/README.md)** now supplies the changed
-mock parts and three PLA plug trials as one verified PLA/PETG-interface job.
+The stale full `STEP/assembly.step` was removed on 2 November: it contained the
+earlier cover and its refresh had failed for lack of system memory. Use the
+individual current parts. `src/assembly.py` retains the assembly generator;
+earlier mock jobs are not updated print files.
+The **[marked A1 flat-bed set](REPRINT_A1/FLAT_BEDS/README.md)** supplies the changed
+mock parts in six support-free trial beds, plus three one-piece PLA plugs on a
+separate bed with PLA support stands and thin PETG contact layers. All 26 replacements
+have engraved IDs; the quarter beds use PLA only.
 The saved [DXF preview](review/top_acrylic-cut.png) was visually reviewed.
 The STEP snapshot renderer returned blank frames in both attempted display modes;
 the panel's native validity and sixteen hole dimensions were checked directly.
@@ -95,7 +98,7 @@ positions change.
   optional print-fit coupon. Existing enclosure parts do not change for this accessory.
 - [Revised PCB](pcb/PHBox-ergonomic.kicad_pcb) and
   [KiCad project](pcb/PHBox-ergonomic.kicad_pro).
-- [Installed assembly](STEP/assembly.step) and [PCB reference](reference/board.step).
+- [Assembly generator](src/assembly.py) and [PCB reference](reference/board.step).
 - [Top acrylic](STEP/top_acrylic.step), [cutting DXF](DXF/top_acrylic.dxf).
 - [Switch plate](STEP/switch_plate.step), [cutting DXF](DXF/switch_plate.dxf).
 - [Upper spacer](STEP/top_spacer.step), [print mesh](STL/top_spacer.stl).
@@ -108,7 +111,7 @@ positions change.
 - [Plan-view comparison](review/layout-comparison.svg).
 
 The older stacked/individual mock-kit print jobs and 35-step mock manual refer
-to the **previous layout**. Use the [new 20-part replacement stack](REPRINT_A1/README.md)
+to the **previous layout**. Use the [new 26-part triangular-jointed replacement set](REPRINT_A1/PRINT_THIS.md)
 for the changed parts and reuse the unchanged pieces listed there. The earlier
 complete-kit jobs, packages and manufacturing exports were not overwritten.
 

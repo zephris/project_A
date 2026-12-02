@@ -1,0 +1,19 @@
+{
+  "prepared_date": "2026-11-02",
+  "part_count": 26,
+  "source_hashes_match": true,
+  "archives_unchanged": {
+    "reprint_stack.gcode.3mf": "2d71645429e64707c153885e7e6e2796642bdd538916ef1aa59320d3b92bc062",
+    "reprint_stack_project.3mf": "c8ff25129d6365bb951a6eb7e77060589554d18a0c7aedaecc2849d797dc83cd"
+  },
+  "maximum_native_placement_error_mm": 0.0014437000000029343,
+  "current_configuration": "A1 / 0.4 mm standard stainless / Textured PEI / PLA models / PETG interfaces",
+  "full_arc_bounds_passed": true,
+  "required_generated_path_edge_margin_mm": 5,
+  "printing_time_hours": 44.03357638888889,
+  "PLA_g": 503.319091796875,
+  "PETG_g": 154.15106201171875,
+  "material_includes": "Models, support, release interfaces, tower and purge",
+  "scope": "Wider-layout replacement fitment mock. File-only check; no printer contacted.",
+  "failures": []
+}

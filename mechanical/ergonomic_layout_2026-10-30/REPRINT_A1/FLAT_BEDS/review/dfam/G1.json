@@ -1,0 +1,111 @@
+{
+  "file": "C:\\Users\\admin\\Documents\\KiCad\\9.0\\projects\\project_a_latest\\project_A\\mechanical\\ergonomic_layout_2026-10-30\\REPRINT_A1\\STL\\pad_1_1_INSTALLED_HEIGHT_GAUGE.stl",
+  "mesh": {
+    "bbox_mm": [
+      8.0,
+      18.0,
+      1.65
+    ],
+    "volume_mm3": 236.4,
+    "surface_area_mm2": 374.9,
+    "triangle_count": 532,
+    "watertight": true,
+    "euler_number": 2,
+    "body_count": 1
+  },
+  "scale": {
+    "bbox_diagonal_mm": 19.7666,
+    "units_suspect": false,
+    "note": "bbox consistent with millimetre units"
+  },
+  "overhangs": {
+    "angle_limit_used_deg": 45.0,
+    "down_facing_area_below_limit_mm2": 0.0,
+    "down_facing_area_below_limit_pct": 0.0,
+    "face_count_below_limit": 0,
+    "down_facing_angle_histogram_mm2": {},
+    "largest_faces_below_limit": []
+  },
+  "wall_thickness": {
+    "samples_valid": 532,
+    "min_mm": 1.548,
+    "p05_mm": 1.649,
+    "p25_mm": 1.649,
+    "median_mm": 1.649,
+    "max_mm": 18.391,
+    "thinnest_samples": [
+      {
+        "location_xyz": [
+          5.31,
+          7.69,
+          1.55
+        ],
+        "thickness_mm": 1.548
+      },
+      {
+        "location_xyz": [
+          5.31,
+          9.31,
+          1.55
+        ],
+        "thickness_mm": 1.548
+      },
+      {
+        "location_xyz": [
+          5.94,
+          7.91,
+          1.55
+        ],
+        "thickness_mm": 1.548
+      },
+      {
+        "location_xyz": [
+          3.29,
+          8.94,
+          1.55
+        ],
+        "thickness_mm": 1.548
+      },
+      {
+        "location_xyz": [
+          2.89,
+          7.69,
+          1.55
+        ],
+        "thickness_mm": 1.548
+      },
+      {
+        "location_xyz": [
+          2.89,
+          7.69,
+          1.55
+        ],
+        "thickness_mm": 1.548
+      },
+      {
+        "location_xyz": [
+          2.89,
+          7.69,
+          1.55
+        ],
+        "thickness_mm": 1.548
+      },
+      {
+        "location_xyz": [
+          5.09,
+          10.34,
+          1.55
+        ],
+        "thickness_mm": 1.548
+      }
+    ]
+  },
+  "support_volume": {
+    "angle_limit_used_deg": 45.0,
+    "estimated_support_volume_mm3": 0.0,
+    "part_volume_mm3": 236.4,
+    "support_to_part_ratio_pct": 0.0,
+    "method": "prism from face centroid to build plate; coarse upper-bound estimate"
+  },
+  "partial": false
+}

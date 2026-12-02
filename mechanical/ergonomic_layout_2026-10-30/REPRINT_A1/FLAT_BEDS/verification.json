@@ -1,0 +1,333 @@
+{
+  "jobs": [
+    {
+      "name": "bed_00_coupon",
+      "optional": true,
+      "ids": [
+        "T15",
+        "F15",
+        "T20",
+        "F20",
+        "T25",
+        "F25"
+      ],
+      "quarters": 0,
+      "seconds": 960.8143920898438,
+      "PLA_total_g": 1.488548755645752,
+      "PETG_total_g": 0.0,
+      "material_breakdown": {
+        "PLA": {
+          "models_and_brim_g": 1.488548755645752,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 1.488548755645752
+        },
+        "PETG": {
+          "models_and_brim_g": 0.0,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 0.0
+        }
+      },
+      "AMS_changes": 0,
+      "native_placement_max_error_mm": 1.9499999979188942e-06,
+      "longest_bridge_extrusion_chord_mm": 12.426369743412595,
+      "sha256": "bd3d34fc7ebf4a17e90c44c9b8c87c5f64a30af5bb392862f70940dde1144fec",
+      "support_enabled": false,
+      "plug_interface_evidence": null,
+      "failures": []
+    },
+    {
+      "name": "bed_01_flat",
+      "optional": false,
+      "ids": [
+        "U1",
+        "U2",
+        "U4",
+        "U3",
+        "L3",
+        "R1",
+        "S4",
+        "G7",
+        "G1"
+      ],
+      "quarters": 6,
+      "seconds": 15142.9208984375,
+      "PLA_total_g": 56.010101318359375,
+      "PETG_total_g": 0.0,
+      "material_breakdown": {
+        "PLA": {
+          "models_and_brim_g": 56.010101318359375,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 56.010101318359375
+        },
+        "PETG": {
+          "models_and_brim_g": 0.0,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 0.0
+        }
+      },
+      "AMS_changes": 0,
+      "native_placement_max_error_mm": 1.2811540472057459e-05,
+      "longest_bridge_extrusion_chord_mm": 62.263580510600235,
+      "sha256": "ca2acdc315fe15c57b722134bd4c0ee159f8833b56fb95796a5dfc202dee97ef",
+      "support_enabled": false,
+      "plug_interface_evidence": null,
+      "failures": []
+    },
+    {
+      "name": "bed_02_flat",
+      "optional": false,
+      "ids": [
+        "S3",
+        "L4",
+        "T3",
+        "S2"
+      ],
+      "quarters": 4,
+      "seconds": 11118.7236328125,
+      "PLA_total_g": 46.3627815246582,
+      "PETG_total_g": 0.0,
+      "material_breakdown": {
+        "PLA": {
+          "models_and_brim_g": 46.3627815246582,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 46.3627815246582
+        },
+        "PETG": {
+          "models_and_brim_g": 0.0,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 0.0
+        }
+      },
+      "AMS_changes": 0,
+      "native_placement_max_error_mm": 1.0148242211016623e-05,
+      "longest_bridge_extrusion_chord_mm": 135.4937406414038,
+      "sha256": "5181d6d4f08de739ac874d2fced41b4cbeee777c9393797269ac52455031eeea",
+      "support_enabled": false,
+      "plug_interface_evidence": null,
+      "failures": []
+    },
+    {
+      "name": "bed_03_flat",
+      "optional": false,
+      "ids": [
+        "S1",
+        "T4",
+        "B3"
+      ],
+      "quarters": 3,
+      "seconds": 9236.296875,
+      "PLA_total_g": 43.02450180053711,
+      "PETG_total_g": 0.0,
+      "material_breakdown": {
+        "PLA": {
+          "models_and_brim_g": 43.02450180053711,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 43.02450180053711
+        },
+        "PETG": {
+          "models_and_brim_g": 0.0,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 0.0
+        }
+      },
+      "AMS_changes": 0,
+      "native_placement_max_error_mm": 1.0548242158847643e-05,
+      "longest_bridge_extrusion_chord_mm": 160.64892879194682,
+      "sha256": "58148abb022a753803baad4763aa621a837b8f7b3d0350d0cda4f5843fb3d5db",
+      "support_enabled": false,
+      "plug_interface_evidence": null,
+      "failures": []
+    },
+    {
+      "name": "bed_04_flat",
+      "optional": false,
+      "ids": [
+        "L2",
+        "T2",
+        "B4"
+      ],
+      "quarters": 3,
+      "seconds": 10664.9248046875,
+      "PLA_total_g": 49.84177017211914,
+      "PETG_total_g": 0.0,
+      "material_breakdown": {
+        "PLA": {
+          "models_and_brim_g": 49.84177017211914,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 49.84177017211914
+        },
+        "PETG": {
+          "models_and_brim_g": 0.0,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 0.0
+        }
+      },
+      "AMS_changes": 0,
+      "native_placement_max_error_mm": 8.674121119156553e-06,
+      "longest_bridge_extrusion_chord_mm": 140.9495506803764,
+      "sha256": "8e0f1ed7ff826b8929b7bae4f5e34394eb294a40fa924cb0fa0d7249e330f628",
+      "support_enabled": false,
+      "plug_interface_evidence": null,
+      "failures": []
+    },
+    {
+      "name": "bed_05_flat",
+      "optional": false,
+      "ids": [
+        "L1",
+        "T1"
+      ],
+      "quarters": 2,
+      "seconds": 8546.7841796875,
+      "PLA_total_g": 38.392417907714844,
+      "PETG_total_g": 0.0,
+      "material_breakdown": {
+        "PLA": {
+          "models_and_brim_g": 38.392417907714844,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 38.392417907714844
+        },
+        "PETG": {
+          "models_and_brim_g": 0.0,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 0.0
+        }
+      },
+      "AMS_changes": 0,
+      "native_placement_max_error_mm": 4.300000006729476e-06,
+      "longest_bridge_extrusion_chord_mm": 148.70216494052804,
+      "sha256": "0fc8f5060ef6c3de1c4bf17be7b4f0d4a2475262ee1d5ca47e0f4a5b9e8d19d4",
+      "support_enabled": false,
+      "plug_interface_evidence": null,
+      "failures": []
+    },
+    {
+      "name": "bed_06_flat",
+      "optional": false,
+      "ids": [
+        "B1",
+        "B2"
+      ],
+      "quarters": 2,
+      "seconds": 8100.630859375,
+      "PLA_total_g": 40.586395263671875,
+      "PETG_total_g": 0.0,
+      "material_breakdown": {
+        "PLA": {
+          "models_and_brim_g": 40.586395263671875,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 40.586395263671875
+        },
+        "PETG": {
+          "models_and_brim_g": 0.0,
+          "support_g": 0.0,
+          "tower_g": 0.0,
+          "purge_g_inferred": 0.0,
+          "total_g": 0.0
+        }
+      },
+      "AMS_changes": 0,
+      "native_placement_max_error_mm": 1.0548242187269352e-05,
+      "longest_bridge_extrusion_chord_mm": 141.21694843396102,
+      "sha256": "7d94579bdfd7152741016ccba0fa73a8c0676f50d81f726c8e644005ae5bcc2d",
+      "support_enabled": false,
+      "plug_interface_evidence": null,
+      "failures": []
+    },
+    {
+      "name": "bed_plugs",
+      "optional": false,
+      "ids": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "quarters": 0,
+      "seconds": 2789.698974609375,
+      "PLA_total_g": 6.328657627105713,
+      "PETG_total_g": 2.2528750896453857,
+      "material_breakdown": {
+        "PLA": {
+          "models_and_brim_g": 2.79125860245125,
+          "support_g": 0.01466509788139188,
+          "tower_g": 1.6119663857533615,
+          "purge_g_inferred": 1.9107675410197098,
+          "total_g": 6.328657627105713
+        },
+        "PETG": {
+          "models_and_brim_g": 1.7106610572525938e-09,
+          "support_g": 0.06497779317497432,
+          "tower_g": 0.2619650361585159,
+          "purge_g_inferred": 1.9259322586012344,
+          "total_g": 2.2528750896453857
+        }
+      },
+      "AMS_changes": 4,
+      "native_placement_max_error_mm": 3.800000001774606e-06,
+      "longest_bridge_extrusion_chord_mm": 20.349902923601388,
+      "sha256": "e34d4ecef7adbff76906f1f31d5b47885737cfb3ac3e5eb5830d12e93f55ef2d",
+      "support_enabled": true,
+      "plug_interface_evidence": {
+        "PLA_support_transition_z_mm": 2.3,
+        "top_PETG_contact_layer_z_mm": [
+          2.4,
+          2.5
+        ],
+        "layer_thickness_mm": 0.1,
+        "interface_total_thickness_mm": 0.2
+      },
+      "failures": []
+    }
+  ],
+  "total_seconds": 66560.79461669922,
+  "total_PLA_g": 282.035174369812,
+  "total_PETG_g": 2.2528750896453857,
+  "material_breakdown": {
+    "PLA": {
+      "models_and_brim_g": 278.49777534515755,
+      "support_g": 0.01466509788139188,
+      "tower_g": 1.6119663857533615,
+      "purge_g_inferred": 1.9107675410197098,
+      "total_g": 282.035174369812
+    },
+    "PETG": {
+      "models_and_brim_g": 1.7106610572525938e-09,
+      "support_g": 0.06497779317497432,
+      "tower_g": 0.2619650361585159,
+      "purge_g_inferred": 1.9259322586012344,
+      "total_g": 2.2528750896453857
+    }
+  },
+  "AMS_changes": 4,
+  "printer": "A1 / stock 0.4 mm stainless / Textured PEI",
+  "profile": "Bambu PLA, 0.10 mm layers, 2 walls, 10% infill; PETG-release interfaces only on supported plug bed",
+  "checks": "Unchanged stock A1 service templates; saved mesh bounds and source hashes; CRC; exact 256 mm machine limits; full XY arc and extrusion-width envelopes with 5 mm margin; no generated supports on flat beds; PETG interface paths below each plug clip. No printer contacted.",
+  "limits": "Physical bridge quality, adhesion, clip strength and printed fit require a trial; negative marking strokes are approximately 0.68 mm wide and 0.1 mm deep. Slicer purge is total minus main minus tower (inferred); printer calibration/startup extrusion may be additional.",
+  "failures": []
+}

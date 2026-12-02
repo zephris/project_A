@@ -1,0 +1,20 @@
+{
+  "name": "small_parts",
+  "file": "INDIVIDUAL/small_parts.gcode.3mf",
+  "seconds": 6577.38720703125,
+  "filament_changes": 16,
+  "filaments": [
+    {
+      "filament_id": "GFA00",
+      "id": 1,
+      "main_used_g": 4.633632183074951,
+      "total_used_g": 14.546499252319336
+    },
+    {
+      "filament_id": "GFG99",
+      "id": 2,
+      "main_used_g": 0.3549082279205322,
+      "total_used_g": 9.29039478302002
+    }
+  ]
+}

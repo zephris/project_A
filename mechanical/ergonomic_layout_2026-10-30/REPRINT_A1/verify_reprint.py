@@ -15,7 +15,7 @@ from shapely.prepared import prep
 
 def main():
     m=json.loads((HERE/'stack-manifest.json').read_text());parts=m['parts']
-    assert len(parts)==20 and sum('button_blank' in p['name'] for p in parts)==3
+    assert len(parts)==26 and sum('button_blank' in p['name'] for p in parts)==3
     a=np.array([[p['x'],p['y'],p['z']] for p in parts]);b=a+np.array([p['size_mm'] for p in parts])
     gaps=[];adjacent=[]
     for i,p in enumerate(parts):
@@ -28,12 +28,9 @@ def main():
     file=HERE/'reprint_stack.gcode.3mf'
     with zipfile.ZipFile(file) as z:contents={n:z.read(n) for n in z.namelist()}
     cfg=ET.fromstring(contents['Metadata/model_settings.config']);native=cfg.findall('object/part')
-    assert len(native)==20,(len(native),[el.attrib for el in native])
-    # Preserve clear individual labels in the native editable project and print archive.
+    assert len(native)==26,(len(native),[el.attrib for el in native])
+    # Name the editable project's components, leaving the sliced archive immutable.
     for el,p in zip(native,parts):el.find("metadata[@key='name']").set('value',p['name'])
-    contents['Metadata/model_settings.config']=ET.tostring(cfg,encoding='utf-8',xml_declaration=True)
-    with zipfile.ZipFile(file,'w',zipfile.ZIP_DEFLATED) as z:
-        for name,data in contents.items():z.writestr(name,data)
     actual=saved_mesh_bounds(contents)
     max_error=max(float(abs(actual[el.get('id')]-np.array([a[i],b[i]])).max()) for i,el in enumerate(native))
     assert max_error<.02,max_error
@@ -108,7 +105,7 @@ def main():
     (HERE/'review/bounds-audit.json').write_text(json.dumps(audit_result,indent=2)+'\n')
     assert not audit_result['failures'],audit_result['failures']
     # Native editable project without cached toolpaths; exact saved component transforms retained.
-    project=dict(contents);pcfg=ET.fromstring(project['Metadata/model_settings.config'])
+    project=dict(contents);pcfg=cfg
     for plate in pcfg.findall('plate'):
         for el in list(plate):
             if el.get('key')=='gcode_file':plate.remove(el)
@@ -140,13 +137,13 @@ def main():
     material={'estimated_hours':info['total_predication']/3600,'AMS_changes':info['filament_change_times'],
               'totals_g':total,'categories':categories,'method':'Slicer totals; feature extrusion volumes partition supports/tower. Purge is total minus main minus tower, including rounding residuals. No weighed consumption.'}
     (HERE/'review/material-breakdown.json').write_text(json.dumps(material,indent=2)+'\n')
-    result={'part_count':20,'failures':[],'source_hashes_match':True,'native_position_max_error_mm':max_error,
+    result={'part_count':26,'failures':[],'source_hashes_match':True,'native_position_max_error_mm':max_error,
             'minimum_vertical_bbox_gap_mm':min(gaps),'height_mm':m['height_mm'],'source_xy_min_mm':a[:,:2].min(axis=0).tolist(),'source_xy_max_mm':b[:,:2].max(axis=0).tolist(),
             'verified_settings':expected,'stock_A1_service_templates_unchanged':True,'elevated_part_contacts':below,
             'interfaces_on_both_faces_of_panel_gaps':adjacent,'blank_arm_support_contacts':blank_contacts,
             'Gcode_sha256':hashlib.sha256(file.read_bytes()).hexdigest(),
             'limits':'Sampled interface path presence in footprints does not prove complete underside coverage or physical release. Prototype PLA mock only; no printer contacted.'}
     (HERE/'review/verification.json').write_text(json.dumps(result,indent=2)+'\n')
-    print(json.dumps({'parts':20,'position_error_mm':max_error,'hours':material['estimated_hours'],'material_g':total,'failures':[]},indent=2))
+    print(json.dumps({'parts':26,'position_error_mm':max_error,'hours':material['estimated_hours'],'material_g':total,'failures':[]},indent=2))
 
 if __name__=='__main__':main()

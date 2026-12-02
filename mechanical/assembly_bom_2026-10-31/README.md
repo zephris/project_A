@@ -122,7 +122,7 @@ SGF MonKeys remain the selected purchased cap. Custom PETG caps are authorized i
 ## Fabrication and assembly notes
 
 - Layer order: top acrylic → upper spacer/plate/heatsink/screen → PCB → real foam → lower spacer → bottom acrylic. PCB and its attachments remain a floating foam-supported island.
-- Use **individual current parts** linked above. The combined current assembly STEP still contains the earlier top cover; it is not cutting artwork. Top DXF is regenerated; bottom cover is supplied as STEP. DXF profiles use millimetres and zero kerf compensation. Have the shop compensate once.
+- Use **individual current parts** linked above. The stale combined assembly STEP was removed on 2 November; rebuild from current sources only when needed. Top DXF is regenerated; bottom cover is supplied as STEP. DXF profiles use millimetres and zero kerf compensation. Have the shop compensate once.
 - Covers are **2.0 mm cast acrylic**. Obtain a countersinking coupon before machining their 1.65 mm-deep countersinks. Do not substitute thicker sheet without revising the stack.
 - The switch plate is **1.30 mm aluminium** and the heatsink is **milled 6061-T6 with contact bosses**. Neither is replaced by a plastic mock. There is one upper heatsink in the current design, with no lower aluminium plate.
 - All stepped insulating posts, rear caps and relieved washers are custom geometry. Printed pilot holes and nominal CAD fits are not thread-strength validation. The existing plan permits printed prototypes; POM machining is an alternative. Ask a local plastics workshop for capability and a quote if printed joints fail qualification.

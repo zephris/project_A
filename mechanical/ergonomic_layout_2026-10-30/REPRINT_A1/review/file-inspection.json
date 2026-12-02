@@ -3,8 +3,8 @@
   "evidence": "file-only",
   "dispatch_authorized": false,
   "artifact": {
-    "sha256": "97b1c7ed71c0835d2763b8a1017e639dc3036aeb44687b86c5a092bc428b7be3",
-    "byte_length": 5889159,
+    "sha256": "2d71645429e64707c153885e7e6e2796642bdd538916ef1aa59320d3b92bc062",
+    "byte_length": 8539571,
     "file_format": "3mf"
   },
   "selection": {
@@ -29,7 +29,7 @@
       1
     ],
     "plateInternalPath": "Metadata/plate_1.gcode",
-    "sha256": "97b1c7ed71c0835d2763b8a1017e639dc3036aeb44687b86c5a092bc428b7be3",
+    "sha256": "2d71645429e64707c153885e7e6e2796642bdd538916ef1aa59320d3b92bc062",
     "maxNozzleTemperature": 245,
     "maxBedTemperature": 65,
     "maxChamberTemperature": 0,

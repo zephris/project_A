@@ -1,0 +1,436 @@
+{
+  "part_count": 26,
+  "failures": [],
+  "source_hashes_match": true,
+  "native_position_max_error_mm": 0.0014437000000029343,
+  "minimum_vertical_bbox_gap_mm": 0.9999999999999964,
+  "height_mm": 47.95,
+  "source_xy_min_mm": [
+    14.0,
+    14.0
+  ],
+  "source_xy_max_mm": [
+    242.0,
+    240.84045502243114
+  ],
+  "verified_settings": {
+    "printer_model": "Bambu Lab A1",
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "printable_area": [
+      "0x0",
+      "256x0",
+      "256x256",
+      "0x256"
+    ],
+    "printable_height": "256",
+    "print_sequence": "by layer",
+    "layer_height": "0.1",
+    "initial_layer_print_height": "0.1",
+    "filament_type": [
+      "PLA",
+      "PETG"
+    ],
+    "support_on_build_plate_only": "0",
+    "support_filament": "1",
+    "support_interface_filament": "2",
+    "support_top_z_distance": "0",
+    "support_bottom_z_distance": "0",
+    "support_interface_top_layers": "2",
+    "support_interface_bottom_layers": "2",
+    "support_interface_spacing": "0",
+    "support_bottom_interface_spacing": "0",
+    "enable_prime_tower": "1",
+    "flush_into_objects": "0",
+    "flush_into_support": "0",
+    "flush_into_infill": "0",
+    "flush_volumes_matrix": [
+      "0",
+      "800",
+      "800",
+      "0"
+    ]
+  },
+  "stock_A1_service_templates_unchanged": true,
+  "elevated_part_contacts": [
+    {
+      "part": "top_acrylic_SURROGATE_QUARTER_3",
+      "base_z_mm": 3.0,
+      "PETG_interface_segments_below": 1594
+    },
+    {
+      "part": "top_acrylic_SURROGATE_QUARTER_4",
+      "base_z_mm": 3.0,
+      "PETG_interface_segments_below": 1550
+    },
+    {
+      "part": "bottom_acrylic_SURROGATE_QUARTER_1",
+      "base_z_mm": 6.0,
+      "PETG_interface_segments_below": 1230
+    },
+    {
+      "part": "bottom_acrylic_SURROGATE_QUARTER_2",
+      "base_z_mm": 6.0,
+      "PETG_interface_segments_below": 1034
+    },
+    {
+      "part": "bottom_acrylic_SURROGATE_QUARTER_3",
+      "base_z_mm": 9.0,
+      "PETG_interface_segments_below": 868
+    },
+    {
+      "part": "bottom_acrylic_SURROGATE_QUARTER_4",
+      "base_z_mm": 9.0,
+      "PETG_interface_segments_below": 756
+    },
+    {
+      "part": "switch_plate_QUARTER_1",
+      "base_z_mm": 12.0,
+      "PETG_interface_segments_below": 1804
+    },
+    {
+      "part": "switch_plate_QUARTER_2",
+      "base_z_mm": 12.0,
+      "PETG_interface_segments_below": 1502
+    },
+    {
+      "part": "switch_plate_QUARTER_3",
+      "base_z_mm": 14.3,
+      "PETG_interface_segments_below": 1780
+    },
+    {
+      "part": "switch_plate_QUARTER_4",
+      "base_z_mm": 14.3,
+      "PETG_interface_segments_below": 1522
+    },
+    {
+      "part": "bottom_spacer_QUARTER_1",
+      "base_z_mm": 16.6,
+      "PETG_interface_segments_below": 1994
+    },
+    {
+      "part": "bottom_spacer_QUARTER_2",
+      "base_z_mm": 16.6,
+      "PETG_interface_segments_below": 1878
+    },
+    {
+      "part": "bottom_spacer_QUARTER_3",
+      "base_z_mm": 20.8,
+      "PETG_interface_segments_below": 2246
+    },
+    {
+      "part": "bottom_spacer_QUARTER_4",
+      "base_z_mm": 20.8,
+      "PETG_interface_segments_below": 1386
+    },
+    {
+      "part": "top_spacer_QUARTER_1",
+      "base_z_mm": 27.2,
+      "PETG_interface_segments_below": 1218
+    },
+    {
+      "part": "top_spacer_QUARTER_2",
+      "base_z_mm": 27.2,
+      "PETG_interface_segments_below": 1046
+    },
+    {
+      "part": "top_spacer_QUARTER_3",
+      "base_z_mm": 38.1,
+      "PETG_interface_segments_below": 1248
+    },
+    {
+      "part": "top_spacer_QUARTER_4",
+      "base_z_mm": 38.1,
+      "PETG_interface_segments_below": 1086
+    }
+  ],
+  "interfaces_on_both_faces_of_panel_gaps": [
+    {
+      "lower": "top_acrylic_SURROGATE_QUARTER_1",
+      "upper": "top_acrylic_SURROGATE_QUARTER_3",
+      "gap_mm": 1.0,
+      "PETG_segments_on_lower_face": 1397,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 2.0,
+          "PETG_interface_segments": 1397
+        }
+      ],
+      "PETG_segments_below_upper_face": 1594
+    },
+    {
+      "lower": "top_acrylic_SURROGATE_QUARTER_2",
+      "upper": "top_acrylic_SURROGATE_QUARTER_4",
+      "gap_mm": 1.0,
+      "PETG_segments_on_lower_face": 1335,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 2.0,
+          "PETG_interface_segments": 1335
+        }
+      ],
+      "PETG_segments_below_upper_face": 1550
+    },
+    {
+      "lower": "top_acrylic_SURROGATE_QUARTER_3",
+      "upper": "bottom_acrylic_SURROGATE_QUARTER_1",
+      "gap_mm": 1.0,
+      "PETG_segments_on_lower_face": 1392,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 5.0,
+          "PETG_interface_segments": 1392
+        }
+      ],
+      "PETG_segments_below_upper_face": 1230
+    },
+    {
+      "lower": "top_acrylic_SURROGATE_QUARTER_4",
+      "upper": "bottom_acrylic_SURROGATE_QUARTER_2",
+      "gap_mm": 1.0,
+      "PETG_segments_on_lower_face": 1273,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 5.0,
+          "PETG_interface_segments": 1273
+        }
+      ],
+      "PETG_segments_below_upper_face": 1034
+    },
+    {
+      "lower": "bottom_acrylic_SURROGATE_QUARTER_1",
+      "upper": "bottom_acrylic_SURROGATE_QUARTER_3",
+      "gap_mm": 1.0,
+      "PETG_segments_on_lower_face": 1134,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 8.0,
+          "PETG_interface_segments": 1134
+        }
+      ],
+      "PETG_segments_below_upper_face": 868
+    },
+    {
+      "lower": "bottom_acrylic_SURROGATE_QUARTER_2",
+      "upper": "bottom_acrylic_SURROGATE_QUARTER_4",
+      "gap_mm": 1.0,
+      "PETG_segments_on_lower_face": 1391,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 8.0,
+          "PETG_interface_segments": 1391
+        }
+      ],
+      "PETG_segments_below_upper_face": 756
+    },
+    {
+      "lower": "bottom_acrylic_SURROGATE_QUARTER_3",
+      "upper": "switch_plate_QUARTER_1",
+      "gap_mm": 1.0,
+      "PETG_segments_on_lower_face": 953,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 11.0,
+          "PETG_interface_segments": 953
+        }
+      ],
+      "PETG_segments_below_upper_face": 1804
+    },
+    {
+      "lower": "bottom_acrylic_SURROGATE_QUARTER_4",
+      "upper": "switch_plate_QUARTER_2",
+      "gap_mm": 1.0,
+      "PETG_segments_on_lower_face": 807,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 11.0,
+          "PETG_interface_segments": 807
+        }
+      ],
+      "PETG_segments_below_upper_face": 1502
+    },
+    {
+      "lower": "switch_plate_QUARTER_1",
+      "upper": "switch_plate_QUARTER_3",
+      "gap_mm": 1.0,
+      "PETG_segments_on_lower_face": 1263,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 13.3,
+          "PETG_interface_segments": 1263
+        }
+      ],
+      "PETG_segments_below_upper_face": 1780
+    },
+    {
+      "lower": "switch_plate_QUARTER_2",
+      "upper": "switch_plate_QUARTER_4",
+      "gap_mm": 1.0,
+      "PETG_segments_on_lower_face": 888,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 13.3,
+          "PETG_interface_segments": 888
+        }
+      ],
+      "PETG_segments_below_upper_face": 1522
+    },
+    {
+      "lower": "switch_plate_QUARTER_3",
+      "upper": "bottom_spacer_QUARTER_1",
+      "gap_mm": 1.0,
+      "PETG_segments_on_lower_face": 1223,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 15.6,
+          "PETG_interface_segments": 1223
+        }
+      ],
+      "PETG_segments_below_upper_face": 1994
+    },
+    {
+      "lower": "switch_plate_QUARTER_4",
+      "upper": "bottom_spacer_QUARTER_2",
+      "gap_mm": 1.0,
+      "PETG_segments_on_lower_face": 1002,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 15.6,
+          "PETG_interface_segments": 1002
+        }
+      ],
+      "PETG_segments_below_upper_face": 1878
+    },
+    {
+      "lower": "bottom_spacer_QUARTER_1",
+      "upper": "bottom_spacer_QUARTER_3",
+      "gap_mm": 1.0500000000000007,
+      "PETG_segments_on_lower_face": 3567,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 19.75,
+          "PETG_interface_segments": 898
+        },
+        {
+          "surface_z_mm": 18.35,
+          "PETG_interface_segments": 2669
+        }
+      ],
+      "PETG_segments_below_upper_face": 2246
+    },
+    {
+      "lower": "bottom_spacer_QUARTER_2",
+      "upper": "bottom_spacer_QUARTER_4",
+      "gap_mm": 1.0500000000000007,
+      "PETG_segments_on_lower_face": 2811,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 19.75,
+          "PETG_interface_segments": 781
+        },
+        {
+          "surface_z_mm": 18.35,
+          "PETG_interface_segments": 2030
+        }
+      ],
+      "PETG_segments_below_upper_face": 1386
+    },
+    {
+      "lower": "bottom_spacer_QUARTER_3",
+      "upper": "top_spacer_QUARTER_1",
+      "gap_mm": 0.9999999999999964,
+      "PETG_segments_on_lower_face": 3378,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 22.55,
+          "PETG_interface_segments": 2243
+        },
+        {
+          "surface_z_mm": 23.95,
+          "PETG_interface_segments": 875
+        },
+        {
+          "surface_z_mm": 22.155,
+          "PETG_interface_segments": 260
+        }
+      ],
+      "PETG_segments_below_upper_face": 1218
+    },
+    {
+      "lower": "bottom_spacer_QUARTER_4",
+      "upper": "top_spacer_QUARTER_2",
+      "gap_mm": 0.9999999999999964,
+      "PETG_segments_on_lower_face": 2712,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 23.95,
+          "PETG_interface_segments": 802
+        },
+        {
+          "surface_z_mm": 22.55,
+          "PETG_interface_segments": 1910
+        }
+      ],
+      "PETG_segments_below_upper_face": 1046
+    },
+    {
+      "lower": "top_spacer_QUARTER_1",
+      "upper": "top_spacer_QUARTER_3",
+      "gap_mm": 1.0500000000000043,
+      "PETG_segments_on_lower_face": 489,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 31.8,
+          "PETG_interface_segments": 250
+        },
+        {
+          "surface_z_mm": 37.05,
+          "PETG_interface_segments": 155
+        },
+        {
+          "surface_z_mm": 36.5,
+          "PETG_interface_segments": 84
+        }
+      ],
+      "PETG_segments_below_upper_face": 1248
+    },
+    {
+      "lower": "top_spacer_QUARTER_2",
+      "upper": "top_spacer_QUARTER_4",
+      "gap_mm": 1.0500000000000043,
+      "PETG_segments_on_lower_face": 495,
+      "lower_actual_surface_contacts": [
+        {
+          "surface_z_mm": 36.5,
+          "PETG_interface_segments": 92
+        },
+        {
+          "surface_z_mm": 37.05,
+          "PETG_interface_segments": 149
+        },
+        {
+          "surface_z_mm": 31.8,
+          "PETG_interface_segments": 254
+        }
+      ],
+      "PETG_segments_below_upper_face": 1086
+    }
+  ],
+  "blank_arm_support_contacts": [
+    {
+      "part": "button_blank_PLA_trial_1",
+      "PETG_segments_below_curved_arms": 342
+    },
+    {
+      "part": "button_blank_PLA_trial_2",
+      "PETG_segments_below_curved_arms": 358
+    },
+    {
+      "part": "button_blank_PLA_trial_3",
+      "PETG_segments_below_curved_arms": 368
+    }
+  ],
+  "Gcode_sha256": "2d71645429e64707c153885e7e6e2796642bdd538916ef1aa59320d3b92bc062",
+  "limits": "Sampled interface path presence in footprints does not prove complete underside coverage or physical release. Prototype PLA mock only; no printer contacted."
+}

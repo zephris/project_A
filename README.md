@@ -4,9 +4,12 @@ RP2350A arcade controller: 13/16-button layout, Kailh Choc V2 switches, per-key 
 
 **30 October ergonomic revision:** [higher/wider PCB and matching case candidate](mechanical/ergonomic_layout_2026-10-30/README.md), with 32 mm action-column spacing, 20 mm Choc V2-compatible SGF MonKeys/generic round caps and more palm space. The cap selection and cover-opening inputs are updated; current export status is recorded in the candidate README. Electrical routing remains unfinished. The root PCB and earlier mock-print packages retain the preceding layout.
 
-The **[replacement-only A1 print job](mechanical/ergonomic_layout_2026-10-30/REPRINT_A1/README.md)** regenerates the changed mock parts plus three PLA blanking plugs as one supported vertical stack. It uses PLA models and PETG release interfaces; unchanged pieces of the earlier kit are reused.
+The **[marked A1 reprint set](mechanical/ergonomic_layout_2026-10-30/REPRINT_A1/FLAT_BEDS/README.md)** contains 26 mock parts with engraved IDs and rounded triangular dovetail keys. Six flat beds carry the quarters without generated supports; three one-piece PLA plug trials use a separate bed with PLA support stands and thin PETG contact layers. The guide lists each file, estimate, material breakdown and assembly ID. All quarters of each panel family must match; unchanged earlier mounts are reused. Updated 2 November.
 
 ## Active design and manufacture
+
+Project maintenance: [2 November cleanup report and recovery archive](manufacturing/cleanup-2026-11-02.md).
+Legacy/cache working files were consolidated, saving approximately 582 MiB net.
 
 - Active KiCad 10 sources: [project](Flatbox-rev8.kicad_pro), [schematic](Flatbox-rev8.kicad_sch), [PCB](Flatbox-rev8.kicad_pcb), plus local libraries and `3dmodels`.
 - **USB2 moved to the top on 8 October:** [revision and checks](mechanical/USB2-top-assessment-2026-10-08.md). Existing manufacturing files below are the preceding bottom-side revision; regenerate Gerbers/CPL and visually approve USB2 orientation before ordering the current PCB.
@@ -78,8 +81,8 @@ obtained with practical delivery; no new keycap model is included in the BOM.
 
 Use the [current wider-layout part files](mechanical/ergonomic_layout_2026-10-30/README.md)
 with the [17 mm sandwich assembly sequence](mechanical/sandwich_17mm_2026-10-08/README.md).
-The wider PCB still requires routing and fresh manufacturing exports. Its combined
-assembly STEP contains the earlier top cover; use the individual current parts.
+The wider PCB still requires routing and fresh manufacturing exports. Its stale
+combined assembly STEP was removed during cleanup; use the individual current parts.
 This is a **prototype assembly guide**: nominal CAD fits have passed, but real
 switches, hardware, foam and thermal pads must be trial-fitted before making the
 finished enclosure. Overall case size is **292.6 × 191 × 17 mm**, excluding keycaps.
@@ -156,7 +159,7 @@ The **[35-step illustrated mock assembly manual](mechanical/sandwich_17mm_2026-1
 
 The [Bambu A1 PLA print package](mechanical/sandwich_17mm_2026-10-08/MOCK_ONLY/PRINT_A1/README.md) contains one part per 3MF project and validated slice for 0.6/0.4/0.2 mm nozzles. Six oversized parts are split into four sections each. The required kit has 86 individual files, about 471 g / 26.6 hours when printed separately; 19 optional gauge/envelope files are also supplied. Use one AMS Lite PLA colour per print; these estimates exclude nozzle changes, handling and physical fit qualification.
 
-For the requested **single vertically stacked job**, use the [A1 PLA/PETG stack guide](mechanical/sandwich_17mm_2026-10-08/MOCK_ONLY/STACK_A1/README.md). All 105 parts retain their geometry inside an editable multipart assembly. Independently rising panel columns and low side pockets reduce support; 1 mm supported separators use PETG on both contact faces and PLA scaffold inside. The guide includes the small separation trial, full project/slice, actual estimates, numbered views and assembly-review limitations. Print the trial before the full stack.
+The [earlier A1 PLA/PETG stack guide](mechanical/sandwich_17mm_2026-10-08/MOCK_ONLY/STACK_A1/README.md) is retained for the original 105-part mock and reused mounts. Its button layout and unmarked panel meshes predate the current candidate. Use the marked flat-bed reprint guide linked above for current replacement parts.
 
 The [31 October assembly BOM](mechanical/assembly_bom_2026-10-31/README.md)
 supersedes the older AliExpress-first sourcing preference. Prioritise **Perth

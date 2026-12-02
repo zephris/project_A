@@ -1,0 +1,462 @@
+[
+  {
+    "name": "top_acrylic_SURROGATE_QUARTER_1",
+    "file": "INDIVIDUAL/top_acrylic_SURROGATE_QUARTER_1.gcode.3mf",
+    "seconds": 3728.255859375,
+    "filament_changes": 0,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 18.934268951416016,
+        "total_used_g": 18.934268951416016
+      }
+    ]
+  },
+  {
+    "name": "top_acrylic_SURROGATE_QUARTER_2",
+    "file": "INDIVIDUAL/top_acrylic_SURROGATE_QUARTER_2.gcode.3mf",
+    "seconds": 3431.848876953125,
+    "filament_changes": 0,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 17.209535598754883,
+        "total_used_g": 17.209535598754883
+      }
+    ]
+  },
+  {
+    "name": "top_acrylic_SURROGATE_QUARTER_3",
+    "file": "INDIVIDUAL/top_acrylic_SURROGATE_QUARTER_3.gcode.3mf",
+    "seconds": 3270.5029296875,
+    "filament_changes": 0,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 14.406769752502441,
+        "total_used_g": 14.406769752502441
+      }
+    ]
+  },
+  {
+    "name": "top_acrylic_SURROGATE_QUARTER_4",
+    "file": "INDIVIDUAL/top_acrylic_SURROGATE_QUARTER_4.gcode.3mf",
+    "seconds": 2991.626708984375,
+    "filament_changes": 0,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 13.043038368225098,
+        "total_used_g": 13.043038368225098
+      }
+    ]
+  },
+  {
+    "name": "bottom_acrylic_SURROGATE_QUARTER_1",
+    "file": "INDIVIDUAL/bottom_acrylic_SURROGATE_QUARTER_1.gcode.3mf",
+    "seconds": 7164.228515625,
+    "filament_changes": 16,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 21.62882423400879,
+        "total_used_g": 30.278949737548828
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.0881119817495346,
+        "total_used_g": 8.738950729370117
+      }
+    ]
+  },
+  {
+    "name": "bottom_acrylic_SURROGATE_QUARTER_2",
+    "file": "INDIVIDUAL/bottom_acrylic_SURROGATE_QUARTER_2.gcode.3mf",
+    "seconds": 6782.44775390625,
+    "filament_changes": 16,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 19.365053176879883,
+        "total_used_g": 28.01517677307129
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.058551911264657974,
+        "total_used_g": 8.709389686584473
+      }
+    ]
+  },
+  {
+    "name": "bottom_acrylic_SURROGATE_QUARTER_3",
+    "file": "INDIVIDUAL/bottom_acrylic_SURROGATE_QUARTER_3.gcode.3mf",
+    "seconds": 6378.314453125,
+    "filament_changes": 16,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 16.86126708984375,
+        "total_used_g": 25.511388778686523
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.029282156378030777,
+        "total_used_g": 8.680120468139648
+      }
+    ]
+  },
+  {
+    "name": "bottom_acrylic_SURROGATE_QUARTER_4",
+    "file": "INDIVIDUAL/bottom_acrylic_SURROGATE_QUARTER_4.gcode.3mf",
+    "seconds": 6159.1591796875,
+    "filament_changes": 16,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 15.05594539642334,
+        "total_used_g": 23.70606803894043
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.058557718992233276,
+        "total_used_g": 8.709396362304688
+      }
+    ]
+  },
+  {
+    "name": "switch_plate_QUARTER_1",
+    "file": "INDIVIDUAL/switch_plate_QUARTER_1.gcode.3mf",
+    "seconds": 2828.872802734375,
+    "filament_changes": 0,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 13.721506118774414,
+        "total_used_g": 13.721506118774414
+      }
+    ]
+  },
+  {
+    "name": "switch_plate_QUARTER_2",
+    "file": "INDIVIDUAL/switch_plate_QUARTER_2.gcode.3mf",
+    "seconds": 2551.47607421875,
+    "filament_changes": 0,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 12.077073097229004,
+        "total_used_g": 12.077073097229004
+      }
+    ]
+  },
+  {
+    "name": "switch_plate_QUARTER_3",
+    "file": "INDIVIDUAL/switch_plate_QUARTER_3.gcode.3mf",
+    "seconds": 1906.52978515625,
+    "filament_changes": 0,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 7.278976917266846,
+        "total_used_g": 7.278976917266846
+      }
+    ]
+  },
+  {
+    "name": "switch_plate_QUARTER_4",
+    "file": "INDIVIDUAL/switch_plate_QUARTER_4.gcode.3mf",
+    "seconds": 1729.373291015625,
+    "filament_changes": 0,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 6.270956993103027,
+        "total_used_g": 6.270956993103027
+      }
+    ]
+  },
+  {
+    "name": "bottom_spacer_QUARTER_1",
+    "file": "INDIVIDUAL/bottom_spacer_QUARTER_1.gcode.3mf",
+    "seconds": 4903.22216796875,
+    "filament_changes": 2,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 19.935007095336914,
+        "total_used_g": 21.521657943725586
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.02436044067144394,
+        "total_used_g": 1.073250651359558
+      }
+    ]
+  },
+  {
+    "name": "bottom_spacer_QUARTER_2",
+    "file": "INDIVIDUAL/bottom_spacer_QUARTER_2.gcode.3mf",
+    "seconds": 4545.09521484375,
+    "filament_changes": 2,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 18.130775451660156,
+        "total_used_g": 19.71742820739746
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.016245823353528976,
+        "total_used_g": 1.0651360750198364
+      }
+    ]
+  },
+  {
+    "name": "bottom_spacer_QUARTER_3",
+    "file": "INDIVIDUAL/bottom_spacer_QUARTER_3.gcode.3mf",
+    "seconds": 3417.796630859375,
+    "filament_changes": 2,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 10.082883834838867,
+        "total_used_g": 11.669535636901855
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.00812698993831873,
+        "total_used_g": 1.057017207145691
+      }
+    ]
+  },
+  {
+    "name": "bottom_spacer_QUARTER_4",
+    "file": "INDIVIDUAL/bottom_spacer_QUARTER_4.gcode.3mf",
+    "seconds": 4221.916015625,
+    "filament_changes": 2,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 13.498509407043457,
+        "total_used_g": 15.085161209106445
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.016017943620681763,
+        "total_used_g": 1.0649081468582153
+      }
+    ]
+  },
+  {
+    "name": "top_spacer_QUARTER_1",
+    "file": "INDIVIDUAL/top_spacer_QUARTER_1.gcode.3mf",
+    "seconds": 5777.486328125,
+    "filament_changes": 4,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 12.418861389160156,
+        "total_used_g": 17.937183380126953
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.21239548921585083,
+        "total_used_g": 2.4023892879486084
+      }
+    ]
+  },
+  {
+    "name": "top_spacer_QUARTER_2",
+    "file": "INDIVIDUAL/top_spacer_QUARTER_2.gcode.3mf",
+    "seconds": 5463.73095703125,
+    "filament_changes": 4,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 11.48293399810791,
+        "total_used_g": 17.001256942749023
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.218107208609581,
+        "total_used_g": 2.4081010818481445
+      }
+    ]
+  },
+  {
+    "name": "top_spacer_QUARTER_3",
+    "file": "INDIVIDUAL/top_spacer_QUARTER_3.gcode.3mf",
+    "seconds": 12109.6005859375,
+    "filament_changes": 26,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 10.556902885437012,
+        "total_used_g": 30.083833694458008
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.2571563422679901,
+        "total_used_g": 15.121466636657715
+      }
+    ]
+  },
+  {
+    "name": "top_spacer_QUARTER_4",
+    "file": "INDIVIDUAL/top_spacer_QUARTER_4.gcode.3mf",
+    "seconds": 5499.4921875,
+    "filament_changes": 6,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 8.908872604370117,
+        "total_used_g": 15.98416805267334
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.06346498429775238,
+        "total_used_g": 3.3924660682678223
+      }
+    ]
+  },
+  {
+    "name": "option_retainer",
+    "file": "INDIVIDUAL/option_retainer.gcode.3mf",
+    "seconds": 1677.9984130859375,
+    "filament_changes": 2,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 1.0219818353652954,
+        "total_used_g": 3.229721784591675
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.005099468398839235,
+        "total_used_g": 1.0539896488189697
+      }
+    ]
+  },
+  {
+    "name": "pad_1_1_INSTALLED_HEIGHT_GAUGE",
+    "file": "INDIVIDUAL/pad_1_1_INSTALLED_HEIGHT_GAUGE.gcode.3mf",
+    "seconds": 545.3408203125,
+    "filament_changes": 0,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 0.303415447473526,
+        "total_used_g": 0.303415447473526
+      }
+    ]
+  },
+  {
+    "name": "pad_1_7_INSTALLED_HEIGHT_GAUGE",
+    "file": "INDIVIDUAL/pad_1_7_INSTALLED_HEIGHT_GAUGE.gcode.3mf",
+    "seconds": 581.8403930664062,
+    "filament_changes": 0,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 0.44217854738235474,
+        "total_used_g": 0.44217854738235474
+      }
+    ]
+  },
+  {
+    "name": "button_blank_PLA_trial_1",
+    "file": "INDIVIDUAL/button_blank_PLA_trial_1.gcode.3mf",
+    "seconds": 4791.58544921875,
+    "filament_changes": 14,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 1.0954043865203857,
+        "total_used_g": 10.089393615722656
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.13909024000167847,
+        "total_used_g": 7.886457920074463
+      }
+    ]
+  },
+  {
+    "name": "button_blank_PLA_trial_2",
+    "file": "INDIVIDUAL/button_blank_PLA_trial_2.gcode.3mf",
+    "seconds": 4791.58544921875,
+    "filament_changes": 14,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 1.0954043865203857,
+        "total_used_g": 10.089393615722656
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.13909024000167847,
+        "total_used_g": 7.886457920074463
+      }
+    ]
+  },
+  {
+    "name": "button_blank_PLA_trial_3",
+    "file": "INDIVIDUAL/button_blank_PLA_trial_3.gcode.3mf",
+    "seconds": 4791.58544921875,
+    "filament_changes": 14,
+    "filaments": [
+      {
+        "filament_id": "GFA00",
+        "id": 1,
+        "main_used_g": 1.0954043865203857,
+        "total_used_g": 10.089393615722656
+      },
+      {
+        "filament_id": "GFG99",
+        "id": 2,
+        "main_used_g": 0.13909024000167847,
+        "total_used_g": 7.886457920074463
+      }
+    ]
+  }
+]

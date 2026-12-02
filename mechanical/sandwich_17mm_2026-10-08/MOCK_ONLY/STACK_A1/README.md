@@ -2,7 +2,10 @@
 
 **Earlier button layout:** this validated print job does not match the [30 October higher/wider layout candidate](../../../ergonomic_layout_2026-10-30/README.md). Regenerate its parts and slicing before using that PCB revision.
 
-Updated 23 October 2026. **Use this INSET revision.** The earlier stack was reported out of bounds in Bambu Studio; its files and package are quarantined in `SUPERSEDED_DO_NOT_PRINT/`. This replacement was freshly sliced using **Bambu Studio only**, for **A1 / AMS Lite / 0.4 mm nozzle / Textured PEI**.
+Updated 23 October 2026. **Use this INSET revision.** The earlier out-of-bounds
+job's G-code, 3MFs and ZIP were removed on 2 November. Its source-hash manifest
+remains in `SUPERSEDED_DO_NOT_PRINT/` for verification. This replacement was
+freshly sliced using **Bambu Studio only**, for **A1 / AMS Lite / 0.4 mm nozzle / Textured PEI**.
 
 ## Print and review files
 

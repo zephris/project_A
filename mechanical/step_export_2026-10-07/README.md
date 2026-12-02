@@ -34,5 +34,10 @@ Source of copied capacitor models: installed KiCad 10 standard library, https://
 
 ## Cleanup — 9 October 2026
 
-The three superseded STEP outputs named above were removed to reduce disk usage. Use the Choc V2 exports in ../model_completion_2026-10-07. Original scripts, model-audit.json and geometry-validation.json remain as historical provenance and verification evidence; combine.py requires regenerating its old inputs before use. These historical generators are not instructions to modify the active PCB.
+The three superseded STEP outputs named above were removed to reduce disk usage.
+The obsolete `prepare.py` / `combine.py` migration scripts were also removed on
+2 November 2026. `model-audit.json` and `geometry-validation.json` remain as
+historical provenance and verification evidence. Retained 7 October V2 reference
+exports are in ../model_completion_2026-10-07; current enclosure work uses
+../ergonomic_layout_2026-10-30 and the current root PCB.
 

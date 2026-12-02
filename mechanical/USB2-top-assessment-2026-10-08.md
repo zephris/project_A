@@ -24,7 +24,7 @@ Summed routed segment changes: HD- **+0.566 mm**, HD+ **+2.408 mm**, VBUS **−1
 
 Native KiCad 10 DRC after zone refill: **zero errors, zero unconnected items and zero schematic-parity findings**. Two silk-clearance warnings at R2/C4 and R2/R3 remain, with the same finding UUIDs as the baseline. The sixteen intentional switch/LED courtyard exceptions remain the original project rules; no DRC rules were loosened for USB2.
 
-Evidence and reproducible scripts: [candidate audit](../stage2_work/usb_a_top_2026-10-08/audit.json), [candidate DRC](../stage2_work/usb_a_top_2026-10-08/drc.json), [baseline DRC](../stage2_work/usb_a_top_2026-10-08/baseline-drc.json), [routing delta](../stage2_work/usb_a_top_2026-10-08/routing-delta.json). The original PCB is retained as `stage2_work/usb_a_top_2026-10-08/before.kicad_pcb`. Current source SHA-256: `3f6aadb20eb35b7df2a3d103c082da9fad3d124a0a84a652d2cac04c88c36e6a`.
+Retained historical evidence: [candidate audit](../stage2_work/usb_a_top_2026-10-08/audit.json), [candidate DRC](../stage2_work/usb_a_top_2026-10-08/drc.json), [baseline DRC](../stage2_work/usb_a_top_2026-10-08/baseline-drc.json), [routing delta](../stage2_work/usb_a_top_2026-10-08/routing-delta.json). Temporary board copies and one-time migration scripts were removed on 2 November 2026. Source SHA-256 at this revision: `3f6aadb20eb35b7df2a3d103c082da9fad3d124a0a84a652d2cac04c88c36e6a`.
 
 ## Mechanical integration
 

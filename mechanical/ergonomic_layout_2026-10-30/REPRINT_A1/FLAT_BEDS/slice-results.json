@@ -1,0 +1,432 @@
+[
+  {
+    "name": "bed_01_flat",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 1921,
+      "layer_height": 0.10000000149011612,
+      "plate_index": 0,
+      "prepare_time": 101,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "feature_type_times": {
+            "Bottom surface": 934.6563720703125,
+            "Bridge": 1802.8419189453125,
+            "Custom": 384.11767578125,
+            "Flush": 25.0,
+            "Gap infill": 20.106807708740234,
+            "Inner wall": 2214.468505859375,
+            "Internal solid infill": 1763.969970703125,
+            "Outer wall": 3557.065185546875,
+            "Overhang wall": 35.99284744262695,
+            "Sparse infill": 1881.839599609375,
+            "Top surface": 806.7813110351562,
+            "Travel": 1734.5548095703125,
+            "Undefined": 1717.7506103515625
+          },
+          "filament_change_times": 0,
+          "filaments": [
+            {
+              "filament_id": "GFA00",
+              "id": 1,
+              "main_used_g": 56.010101318359375,
+              "total_used_g": 56.010101318359375
+            }
+          ],
+          "generate_support_material_time": 313,
+          "id": 1,
+          "infill_time": 835,
+          "layer_filament_change": 0,
+          "main_predication": 14725.607421875,
+          "make_perimeters_time": 1455,
+          "obj_cached_cnt": 0,
+          "sliced_time": 4265,
+          "sliced_time_with_cache": 1533,
+          "total_predication": 15142.9208984375,
+          "triangle_count": 21994,
+          "warning_message": "It seems object bed_01_flat has floating cantilever. Please re-orient the object or enable support generation."
+        }
+      ],
+      "sparse_infill_density": 10.0,
+      "wall_loops": 2
+    }
+  },
+  {
+    "name": "bed_02_flat",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 1457,
+      "layer_height": 0.10000000149011612,
+      "plate_index": 0,
+      "prepare_time": 82,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "feature_type_times": {
+            "Bottom surface": 1532.0550537109375,
+            "Bridge": 2928.5576171875,
+            "Custom": 384.0187072753906,
+            "Flush": 25.0,
+            "Gap infill": 18.098474502563477,
+            "Inner wall": 744.5830078125,
+            "Internal solid infill": 2107.1416015625,
+            "Outer wall": 1081.3797607421875,
+            "Overhang wall": 0.8698992133140564,
+            "Sparse infill": 544.2713012695312,
+            "Top surface": 1187.7376708984375,
+            "Travel": 582.1114501953125,
+            "Undefined": 565.1401977539062
+          },
+          "filament_change_times": 0,
+          "filaments": [
+            {
+              "filament_id": "GFA00",
+              "id": 1,
+              "main_used_g": 46.3627815246582,
+              "total_used_g": 46.3627815246582
+            }
+          ],
+          "generate_support_material_time": 128,
+          "id": 1,
+          "infill_time": 796,
+          "layer_filament_change": 0,
+          "main_predication": 10701.67578125,
+          "make_perimeters_time": 832,
+          "obj_cached_cnt": 0,
+          "sliced_time": 2506,
+          "sliced_time_with_cache": 673,
+          "total_predication": 11118.7236328125,
+          "triangle_count": 19772,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 10.0,
+      "wall_loops": 2
+    }
+  },
+  {
+    "name": "bed_03_flat",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 1269,
+      "layer_height": 0.10000000149011612,
+      "plate_index": 0,
+      "prepare_time": 61,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "feature_type_times": {
+            "Bottom surface": 1453.108642578125,
+            "Bridge": 2851.4677734375,
+            "Custom": 384.5146179199219,
+            "Flush": 25.0,
+            "Gap infill": 12.337035179138184,
+            "Inner wall": 384.41162109375,
+            "Internal solid infill": 1737.8375244140625,
+            "Outer wall": 562.2354125976562,
+            "Sparse infill": 437.5822448730469,
+            "Top surface": 1102.669677734375,
+            "Travel": 302.4499816894531,
+            "Undefined": 285.08294677734375
+          },
+          "filament_change_times": 0,
+          "filaments": [
+            {
+              "filament_id": "GFA00",
+              "id": 1,
+              "main_used_g": 43.02450180053711,
+              "total_used_g": 43.02450180053711
+            }
+          ],
+          "generate_support_material_time": 66,
+          "id": 1,
+          "infill_time": 467,
+          "layer_filament_change": 0,
+          "main_predication": 8819.1494140625,
+          "make_perimeters_time": 565,
+          "obj_cached_cnt": 0,
+          "sliced_time": 1523,
+          "sliced_time_with_cache": 347,
+          "total_predication": 9236.296875,
+          "triangle_count": 10700,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 10.0,
+      "wall_loops": 2
+    }
+  },
+  {
+    "name": "bed_04_flat",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 1343,
+      "layer_height": 0.10000000149011612,
+      "plate_index": 0,
+      "prepare_time": 69,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "feature_type_times": {
+            "Bottom surface": 1590.2701416015625,
+            "Bridge": 3189.6552734375,
+            "Custom": 384.24029541015625,
+            "Flush": 25.0,
+            "Gap infill": 12.615076065063477,
+            "Inner wall": 482.0961608886719,
+            "Internal solid infill": 1975.1094970703125,
+            "Outer wall": 738.0321655273438,
+            "Overhang wall": 0.9096711874008179,
+            "Sparse infill": 629.6765747070312,
+            "Top surface": 1228.7674560546875,
+            "Travel": 424.85601806640625,
+            "Undefined": 407.9072570800781
+          },
+          "filament_change_times": 0,
+          "filaments": [
+            {
+              "filament_id": "GFA00",
+              "id": 1,
+              "main_used_g": 49.84177017211914,
+              "total_used_g": 49.84177017211914
+            }
+          ],
+          "generate_support_material_time": 93,
+          "id": 1,
+          "infill_time": 489,
+          "layer_filament_change": 0,
+          "main_predication": 10247.6328125,
+          "make_perimeters_time": 654,
+          "obj_cached_cnt": 0,
+          "sliced_time": 1806,
+          "sliced_time_with_cache": 464,
+          "total_predication": 10664.9248046875,
+          "triangle_count": 12832,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 10.0,
+      "wall_loops": 2
+    }
+  },
+  {
+    "name": "bed_05_flat",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 1391,
+      "layer_height": 0.10000000149011612,
+      "plate_index": 0,
+      "prepare_time": 59,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "feature_type_times": {
+            "Bottom surface": 1210.7943115234375,
+            "Bridge": 2421.91552734375,
+            "Custom": 383.94000244140625,
+            "Flush": 25.0,
+            "Gap infill": 13.329330444335938,
+            "Inner wall": 450.92291259765625,
+            "Internal solid infill": 1550.765380859375,
+            "Outer wall": 679.2130737304688,
+            "Overhang wall": 1.3336764574050903,
+            "Sparse infill": 506.55242919921875,
+            "Top surface": 938.0869750976562,
+            "Travel": 381.7684020996094,
+            "Undefined": 365.1470642089844
+          },
+          "filament_change_times": 0,
+          "filaments": [
+            {
+              "filament_id": "GFA00",
+              "id": 1,
+              "main_used_g": 38.392417907714844,
+              "total_used_g": 38.392417907714844
+            }
+          ],
+          "generate_support_material_time": 78,
+          "id": 1,
+          "infill_time": 476,
+          "layer_filament_change": 0,
+          "main_predication": 8129.46533203125,
+          "make_perimeters_time": 653,
+          "obj_cached_cnt": 0,
+          "sliced_time": 1835,
+          "sliced_time_with_cache": 519,
+          "total_predication": 8546.7841796875,
+          "triangle_count": 12704,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 10.0,
+      "wall_loops": 2
+    }
+  },
+  {
+    "name": "bed_06_flat",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 1174,
+      "layer_height": 0.10000000149011612,
+      "plate_index": 0,
+      "prepare_time": 55,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "feature_type_times": {
+            "Bottom surface": 1330.2470703125,
+            "Bridge": 2719.5361328125,
+            "Custom": 384.23455810546875,
+            "Flush": 25.0,
+            "Gap infill": 4.309302806854248,
+            "Inner wall": 217.46484375,
+            "Internal solid infill": 1472.0498046875,
+            "Outer wall": 330.4619140625,
+            "Sparse infill": 438.2524719238281,
+            "Top surface": 1012.5537109375,
+            "Travel": 183.62416076660156,
+            "Undefined": 166.68911743164062
+          },
+          "filament_change_times": 0,
+          "filaments": [
+            {
+              "filament_id": "GFA00",
+              "id": 1,
+              "main_used_g": 40.586395263671875,
+              "total_used_g": 40.586395263671875
+            }
+          ],
+          "generate_support_material_time": 29,
+          "id": 1,
+          "infill_time": 297,
+          "layer_filament_change": 0,
+          "main_predication": 7683.33154296875,
+          "make_perimeters_time": 198,
+          "obj_cached_cnt": 0,
+          "sliced_time": 756,
+          "sliced_time_with_cache": 204,
+          "total_predication": 8100.630859375,
+          "triangle_count": 6360,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 10.0,
+      "wall_loops": 2
+    }
+  },
+  {
+    "name": "bed_00_coupon",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 1073,
+      "layer_height": 0.10000000149011612,
+      "plate_index": 0,
+      "prepare_time": 34,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "feature_type_times": {
+            "Bottom surface": 38.326175689697266,
+            "Bridge": 57.54064178466797,
+            "Custom": 384.0802917480469,
+            "Flush": 25.0,
+            "Gap infill": 4.1552510261535645,
+            "Inner wall": 72.21028900146484,
+            "Internal solid infill": 81.9166030883789,
+            "Outer wall": 127.96072387695312,
+            "Sparse infill": 37.580318450927734,
+            "Top surface": 41.74855041503906,
+            "Travel": 106.98870086669922,
+            "Undefined": 90.27552795410156
+          },
+          "filament_change_times": 0,
+          "filaments": [
+            {
+              "filament_id": "GFA00",
+              "id": 1,
+              "main_used_g": 1.488548755645752,
+              "total_used_g": 1.488548755645752
+            }
+          ],
+          "generate_support_material_time": 11,
+          "id": 1,
+          "infill_time": 104,
+          "layer_filament_change": 0,
+          "main_predication": 543.447265625,
+          "make_perimeters_time": 60,
+          "obj_cached_cnt": 0,
+          "sliced_time": 341,
+          "sliced_time_with_cache": 150,
+          "total_predication": 960.8143920898438,
+          "triangle_count": 1624,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 10.0,
+      "wall_loops": 2
+    }
+  },
+  {
+    "name": "bed_plugs",
+    "result": {
+      "error_string": "Success.",
+      "export_time": 1125,
+      "layer_height": 0.10000000149011612,
+      "plate_index": 0,
+      "prepare_time": 70,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "feature_type_times": {
+            "Bottom surface": 69.58740997314453,
+            "Bridge": 77.20635986328125,
+            "Brim": 55.062278747558594,
+            "Custom": 386.4169921875,
+            "Flush": 614.176513671875,
+            "Gap infill": 7.800230979919434,
+            "Inner wall": 125.44166564941406,
+            "Internal solid infill": 127.21035766601562,
+            "Outer wall": 204.3514404296875,
+            "Prime tower": 644.3797607421875,
+            "Sparse infill": 32.82428741455078,
+            "Support interface": 32.76026916503906,
+            "Support transition": 7.543509006500244,
+            "Top surface": 69.95511627197266,
+            "Travel": 351.9070129394531,
+            "Undefined": 335.0200500488281
+          },
+          "filament_change_times": 4,
+          "filaments": [
+            {
+              "filament_id": "GFA00",
+              "id": 1,
+              "main_used_g": 2.8059237003326416,
+              "total_used_g": 6.328657627105713
+            },
+            {
+              "filament_id": "GFG99",
+              "id": 2,
+              "main_used_g": 0.06497779488563538,
+              "total_used_g": 2.2528750896453857
+            }
+          ],
+          "generate_support_material_time": 62,
+          "id": 1,
+          "infill_time": 206,
+          "layer_filament_change": 0,
+          "main_predication": 1136.6126708984375,
+          "make_perimeters_time": 167,
+          "obj_cached_cnt": 0,
+          "sliced_time": 875,
+          "sliced_time_with_cache": 353,
+          "total_predication": 2789.698974609375,
+          "triangle_count": 5358,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 10.0,
+      "wall_loops": 2
+    }
+  }
+]
